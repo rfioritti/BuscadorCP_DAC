@@ -177,7 +177,7 @@
 
     /* Filtros */
     .filters-stack { display: flex; flex-direction: column; gap: 8px; }
-    .filter-row { }
+    /*.filter-row { }*/
     .filter-row .section-label { margin-bottom: 5px; }
 
     /* Badge contador */
@@ -331,6 +331,153 @@
       margin-top: 10px;
     }
 
+
+    /* Ayuda de búsqueda */
+    .search-card { overflow: visible; }
+    .search-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 7px;
+    }
+    .search-card-header .section-label { margin-bottom: 0; }
+    .search-help {
+      position: relative;
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    .search-help-btn {
+      width: 30px;
+      height: 30px;
+      border: none;
+      background: transparent;
+      padding: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border-radius: 999px;
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .search-help-btn:hover {
+      transform: scale(1.05);
+      filter: drop-shadow(0 2px 6px rgba(0,0,0,0.16));
+    }
+    .search-help-btn:focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 3px;
+    }
+    .search-help-btn img {
+      width: 24px;
+      height: 24px;
+      display: block;
+      object-fit: contain;
+    }
+    .search-help-tooltip {
+      position: absolute;
+      top: -2px;
+      left: calc(100% + 18px);
+      right: auto;
+      width: 300px;
+      background: rgba(255,255,255,0.98);
+      border: 1px solid rgba(0,0,0,0.08);
+      border-radius: 12px;
+      box-shadow: var(--shadow-lg);
+      padding: 12px 13px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateX(-10px);
+      transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+      z-index: 10020;
+    }
+    .search-help:hover .search-help-tooltip,
+    .search-help:focus-within .search-help-tooltip {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateX(0);
+    }
+    .search-help-title {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--blue);
+      margin-bottom: 7px;
+    }
+    .search-help-text {
+      font-size: 12px;
+      color: var(--text);
+      line-height: 1.45;
+      margin-bottom: 6px;
+    }
+    .search-help-text:last-child { margin-bottom: 0; }
+    .search-help-text strong { font-weight: 600; }
+
+    @media (max-width: 900px) {
+      .search-help-tooltip {
+        top: calc(100% + 8px);
+        left: auto;
+        right: -2px;
+        width: min(300px, calc(100vw - 44px));
+        transform: translateY(-4px);
+      }
+      .search-help:hover .search-help-tooltip,
+      .search-help:focus-within .search-help-tooltip {
+        transform: translateY(0);
+      }
+    }
+
+    /* Modo elegir punto */
+    .search-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .map-pick-btn {
+      width: 100%;
+      padding: 9px 12px;
+      background: #f7f8fa;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      transition: border-color 0.15s, box-shadow 0.15s, background 0.15s, color 0.15s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .map-pick-btn:hover {
+      background: white;
+      border-color: rgba(26,108,246,0.32);
+    }
+    .map-pick-btn:focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 3px;
+    }
+    .map-pick-btn.active {
+      background: var(--blue-light);
+      border-color: rgba(26,108,246,0.42);
+      color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(26,108,246,0.10);
+    }
+    .map-pick-btn svg {
+      flex-shrink: 0;
+    }
+    .popup-meta {
+      margin-top: 9px;
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
     /* ── Hint flotante ───────────────────────────────────────────────── */
     .map-hint {
       position: absolute;
@@ -464,8 +611,22 @@
   </div>
 
   <!-- Buscador de dirección -->
-  <div class="card">
-    <div class="section-label">Buscar dirección</div>
+  <div class="card search-card">
+    <div class="search-card-header">
+      <div class="section-label">Buscar dirección</div>
+      <div class="search-help">
+        <button class="search-help-btn" type="button" aria-label="Ver indicaciones para ingresar una dirección">
+          <img src="data:image/png;base64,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" alt="Información" />
+        </button>
+        <div class="search-help-tooltip" role="tooltip">
+          <div class="search-help-title">Cómo ingresar la dirección</div>
+          <div class="search-help-text"><strong>Calle y número:</strong> 18 de Julio 1360, Montevideo</div>
+          <div class="search-help-text"><strong>Esquina:</strong> Calle 11 y Calle 18, Atlántida</div>
+          <div class="search-help-text"><strong>Ruta y km:</strong> Ruta 11 km 165.3, Canelones</div>
+          <div class="search-help-text"><strong>Manzana y solar:</strong> San Salvador, manzana 129, solar 15, Canelones</div>
+        </div>
+      </div>
+    </div>
     <div class="input-wrap" id="search-wrap">
       <span class="field-icon">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
@@ -474,6 +635,18 @@
       </span>
       <input id="q" type="search" placeholder="Ej: 18 de Julio 1360, Montevideo…" autocomplete="off" />
       <div class="ac-dropdown" id="ac-list"></div>
+    </div>
+    <div class="search-actions">
+      <button class="map-pick-btn" id="btnPickPoint" type="button" aria-pressed="false">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M12 2v6"/>
+          <path d="M12 16v6"/>
+          <path d="M2 12h6"/>
+          <path d="M16 12h6"/>
+          <circle cx="12" cy="12" r="3.5"/>
+        </svg>
+        Elegir punto en el mapa
+      </button>
     </div>
   </div>
 
@@ -776,6 +949,9 @@ let searchMarker   = null;
 let hasSelectedAddress = false;
 let acTimeout      = null;
 let acItems        = [];
+let pickedPointMarker = null;
+let pickPointMode  = false;
+const DEFAULT_HINT_TEXT = 'Ingresá una dirección para mostrar puntos en el mapa';
 
 // ═══════════════════════════════════════════════════════════════════
 // ICONO PERSONALIZADO para el pin de búsqueda
@@ -813,6 +989,21 @@ function buildPopup(address, cp) {
         <span class="popup-cp-label">Código Postal</span>
         ${cpHtml}
       </div>
+    </div>`;
+}
+
+function buildPointPopup(lat, lon, cp) {
+  const cpHtml = cp
+    ? `<span class="popup-cp-value">${cp}</span>`
+    : `<span class="popup-cp-value na">No disponible</span>`;
+  return `
+    <div class="popup-body">
+      <div class="popup-address">Punto seleccionado en el mapa</div>
+      <div class="popup-cp-row">
+        <span class="popup-cp-label">Código Postal</span>
+        ${cpHtml}
+      </div>
+      <div class="popup-meta">Coordenadas: ${lat.toFixed(6)}, ${lon.toFixed(6)}</div>
     </div>`;
 }
 
@@ -920,6 +1111,7 @@ filtersToggle.addEventListener('click', () => {
 });
 
 setFiltersExpanded(true);
+loadExternalRouteKmFallback();
 
 function populateDepts(data) {
   const depts = [...new Set(data.map(d => d.departamento).filter(Boolean))].sort();
@@ -940,13 +1132,13 @@ function applyFilters() {
   badgeEl.classList.remove('visible');
 
   if (!hasSelectedAddress) {
-    hintEl.classList.remove('hidden');
+    if (!pickedPointMarker && !pickPointMode) setHint(DEFAULT_HINT_TEXT, true);
     return;
   }
 
   // En esta versión los filtros solo condicionan la búsqueda/autocompletado.
   // No se dibujan marcadores de localidad o departamento: solo el pin de la dirección elegida.
-  hintEl.classList.add('hidden');
+  setHint('', false);
 }
 
 deptEl.addEventListener('change', () => { populateLocs(deptEl.value); applyFilters(); });
@@ -957,6 +1149,63 @@ locEl.addEventListener('change',  applyFilters);
 // ═══════════════════════════════════════════════════════════════════
 const qEl    = document.getElementById('q');
 const acList = document.getElementById('ac-list');
+const btnPickPoint = document.getElementById('btnPickPoint');
+
+function setHint(message, show = true) {
+  hintEl.textContent = message;
+  hintEl.classList.toggle('hidden', !show);
+}
+
+function setPickPointMode(active) {
+  pickPointMode = !!active;
+  btnPickPoint.classList.toggle('active', pickPointMode);
+  btnPickPoint.setAttribute('aria-pressed', String(pickPointMode));
+  map.getContainer().style.cursor = pickPointMode ? 'crosshair' : '';
+
+  if (pickPointMode) {
+    closeAC();
+    setHint('Modo punto activo: hacé clic en cualquier lugar del mapa para obtener el código postal.', true);
+  } else if (!hasSelectedAddress && !pickedPointMarker) {
+    setHint(DEFAULT_HINT_TEXT, true);
+  }
+}
+
+function placePickedPoint(lat, lon) {
+  const cp = getPostalCodeFromJson(lat, lon) || null;
+
+  if (searchMarker) {
+    map.removeLayer(searchMarker);
+    searchMarker = null;
+  }
+  if (pickedPointMarker) {
+    map.removeLayer(pickedPointMarker);
+  }
+
+  pickedPointMarker = L.circleMarker([lat, lon], {
+    radius: 9,
+    color: '#1a6cf6',
+    weight: 3,
+    fillColor: '#ffffff',
+    fillOpacity: 1
+  }).addTo(map)
+    .bindPopup(buildPointPopup(lat, lon, cp), { maxWidth: 290 })
+    .openPopup();
+
+  hasSelectedAddress = false;
+  qEl.value = '';
+  closeAC();
+  setHint('Punto seleccionado. Volvé a activar el modo si querés consultar otro lugar.', true);
+}
+
+btnPickPoint.addEventListener('click', () => {
+  setPickPointMode(!pickPointMode);
+});
+
+map.on('click', e => {
+  if (!pickPointMode) return;
+  placePickedPoint(e.latlng.lat, e.latlng.lng);
+  setPickPointMode(false);
+});
 
 function closeAC() {
   acList.classList.remove('show');
@@ -965,6 +1214,7 @@ function closeAC() {
 }
 
 function extractHouseNumber(value) {
+  if (isRouteKmQuery(value)) return '';
   const match = String(value || '').match(/\b\d+[A-Za-z]?\b/);
   return match ? match[0] : '';
 }
@@ -1004,17 +1254,189 @@ function formatResultSub(item) {
   return String(item.display_name || '').split(',').slice(1, 5).join(',').trim();
 }
 
-function scoreSuggestion(item, query) {
+const SEARCH_STOPWORDS = new Set([
+  'avenida','av','avda','bulevar','boulevard','blvd','calle','ruta','km','doctor','dr','general','gral',
+  'brigadier','brig','presidente','bulevar','rambla','camino','esquina','entre','departamento','uruguay',
+  'ciudad','del','de','la','las','los','el','y','sn','sin','numero'
+]);
+
+function getRoadCandidateFromItem(item) {
+  const address = item.address || {};
+  const parts   = String(item.display_name || '').split(',').map(p => p.trim()).filter(Boolean);
+  return address.road || address.pedestrian || address.footway || address.path || parts[0] || '';
+}
+
+function removeGenericStreetPrefix(value) {
+  return String(value || '')
+    .replace(/^\s*calle\s+(?=[A-Za-zÁÉÍÓÚÑÜ])/i, '')
+    .replace(/^\s*avda?\.?\s+(?=[A-Za-zÁÉÍÓÚÑÜ])/i, 'Avenida ')
+    .trim();
+}
+
+function expandCommonAbbreviations(value) {
+  let q = String(value || '');
+
+  const replacements = [
+    [/\bBrig\.?\s*Gral\.?\b/gi, 'Brigadier General'],
+    [/\bBr\.?\b/gi, 'Bulevar'],
+    [/\bBvar\.?\b/gi, 'Bulevar'],
+    [/\bBlvr\.?\b/gi, 'Bulevar'],
+    [/\bAvda?\.?\b/gi, 'Avenida'],
+    [/\bGral\.?\b/gi, 'General'],
+    [/\bDr\.?\b/gi, 'Doctor'],
+    [/\besq\.?\b/gi, 'y'],
+    [/\bC\.?\s+del\s+Sacramento\b/gi, 'Colonia del Sacramento'],
+    [/\bC\.?\s+de\s+la\s+Costa\b/gi, 'Ciudad de la Costa'],
+    [/\bPta\.?\s+del\s+Este\b/gi, 'Punta del Este'],
+    [/\bPdE\b/gi, 'Punta del Este'],
+    [/\bBr\.?\s+Artigas\b/gi, 'Bulevar Artigas'],
+    [/\bAv\.?\s+Gral\.?\s+Flores\b/gi, 'Avenida General Flores'],
+    [/\bAv\.?\s+8\s+de\s+Octubre\b/gi, 'Avenida 8 de Octubre'],
+    [/\bAv\.?\s+Italia\b/gi, 'Avenida Italia'],
+    [/\bAv\.?\s+Roosevelt\b/gi, 'Avenida Franklin D. Roosevelt'],
+    [/\bAv\.?\s+Franklin\s+D\.?\s+Roosevelt\b/gi, 'Avenida Franklin D. Roosevelt'],
+    [/\bAv\.?\s+Instrucciones\b/gi, 'Avenida Instrucciones'],
+    [/\bAv\.?\s+Central\b/gi, 'Avenida Central']
+  ];
+
+  for (const [rx, repl] of replacements) q = q.replace(rx, repl);
+
+  q = q.replace(/\s*&\s*/g, ' y ');
+  q = q.replace(/\s*\/\s*/g, ' y ');
+  q = q.replace(/\s{2,}/g, ' ');
+  return q.trim();
+}
+
+function getStreetTokens(value) {
+  const normalized = normalizeText(value)
+    .replace(/\([^)]*\)/g, ' ')
+    .replace(/\b\d+[a-z]?\b/g, ' ')
+    .replace(/[^a-z0-9ñü]+/g, ' ')
+    .trim();
+
+  return new Set(
+    normalized
+      .split(/\s+/)
+      .filter(token => token && token.length >= 3 && !SEARCH_STOPWORDS.has(token))
+  );
+}
+
+function countTokenOverlap(a, b) {
+  let overlap = 0;
+  for (const token of a) if (b.has(token)) overlap += 1;
+  return overlap;
+}
+
+function getSearchContext(query) {
+  const inferred = extractLocalityFromRaw(query);
+  return {
+    dept: deptEl.value.trim() || inferred.dept || '',
+    loc:  locEl.value.trim() || inferred.loc  || ''
+  };
+}
+
+function buildSearchQueries(raw, selectedLoc = '', selectedDept = '') {
+  const inferred = extractLocalityFromRaw(raw);
+  const loc  = selectedLoc || inferred.loc || '';
+  const dept = selectedDept || inferred.dept || '';
+  const cleaned = preprocessAddress(raw);
+  const withoutParens = cleaned.replace(/\([^)]*\)/g, ' ').replace(/\s{2,}/g, ' ').trim();
+  const simplified = removeGenericStreetPrefix(withoutParens);
+  const cornerized = withoutParens.replace(/\s{2,}/g, ' ').trim();
+
+  const variants = [cleaned, withoutParens, simplified, cornerized]
+    .map(v => v.trim())
+    .filter(Boolean);
+
+  const queries = [];
+  const seen = new Set();
+
+  function pushQuery(parts) {
+    const q = parts.filter(Boolean).join(', ').replace(/\s{2,}/g, ' ').trim();
+    if (!q) return;
+    const key = normalizeText(q);
+    if (seen.has(key)) return;
+    seen.add(key);
+    queries.push(q);
+  }
+
+  for (const variant of variants) {
+    pushQuery([variant, loc, dept, 'Uruguay']);
+    if (loc && dept) pushQuery([variant, loc, 'Uruguay']);
+    if (dept) pushQuery([variant, dept, 'Uruguay']);
+    if (queries.length >= 4) break;
+  }
+
+  if (!queries.length) pushQuery([cleaned, 'Uruguay']);
+  return queries.slice(0, 4);
+}
+
+function scoreSuggestion(item, query, context = null) {
+  context = context || getSearchContext(query);
+
   let score = 0;
   const qNorm = normalizeText(query);
   const nameNorm = normalizeText(formatResultName(item));
   const displayNorm = normalizeText(item.display_name || '');
+  const roadNorm = normalizeText(getRoadCandidateFromItem(item));
+  const wantedHouse = extractHouseNumber(query);
+  const address = item.address || {};
 
-  if (hasExactHouseMatch(query, item)) score += 100;
-  if (getItemHouseNumber(item)) score += 25;
-  if (nameNorm.startsWith(qNorm)) score += 15;
-  if (displayNorm.includes(qNorm)) score += 10;
+  const queryTokens = getStreetTokens(preprocessAddress(query));
+  const itemTokens = getStreetTokens(`${getRoadCandidateFromItem(item)} ${(item.display_name || '')}`);
+  const overlap = countTokenOverlap(queryTokens, itemTokens);
 
+  if (isRouteKmQuery(query)) {
+    const parsed = parseRouteKmQuery(query);
+    if (parsed) {
+      const routeMatch = displayNorm.includes(`ruta ${parsed.route}`) || roadNorm.includes(`ruta ${parsed.route}`);
+      if (routeMatch) score += 80;
+
+      const itemKm = item.__isFallback
+        ? Number(item.__km)
+        : normalizeKmNumber((item.display_name || '').match(/\bkm\.?\s*([\d]+(?:[\.,]\d+)?)/i)?.[1] || '');
+      if (Number.isFinite(itemKm)) {
+        const diff = Math.abs(itemKm - parsed.km);
+        if (diff <= 0.05) score += 70;
+        else if (diff <= 0.2) score += 45;
+        else if (diff <= 0.8) score += 20;
+      }
+    }
+    if (item.__isFallback) score += 30;
+  } else {
+    if (hasExactHouseMatch(query, item)) score += 110;
+    else if (wantedHouse && getItemHouseNumber(item)) score += 18;
+  }
+
+  score += overlap * 14;
+  if (queryTokens.size && overlap === 0) score -= 18;
+
+  if (nameNorm.startsWith(qNorm)) score += 18;
+  else if (displayNorm.includes(qNorm)) score += 10;
+
+  const ctxDept = normalizeText(context?.dept || '');
+  const ctxLoc  = normalizeText(context?.loc || '');
+  const resDept = normalizeText(getResultDept(address));
+  const resLoc  = normalizeText(getResultLoc(address));
+
+  if (ctxDept) {
+    if ((resDept && (resDept.includes(ctxDept) || ctxDept.includes(resDept))) || displayNorm.includes(ctxDept)) score += 90;
+    else if (resDept) score -= 120;
+  }
+
+  if (ctxLoc) {
+    if ((resLoc && (resLoc.includes(ctxLoc) || ctxLoc.includes(resLoc))) || displayNorm.includes(ctxLoc)) score += 60;
+    else if (resLoc) score -= 45;
+  }
+
+  const parada = String(query || '').match(/\bparada\s+(\d+)/i)?.[1];
+  if (parada && displayNorm.includes(`parada ${parada}`)) score += 35;
+
+  if (/[&]/.test(query) || /\besquina\b/i.test(query) || /\by\b/i.test(query)) {
+    if (displayNorm.includes(' y ') || displayNorm.includes('esquina')) score += 12;
+  }
+
+  if (item.__isFallback) score += 15;
   return score;
 }
 
@@ -1027,16 +1449,20 @@ function renderAC(items, query = '') {
 
   const wantedHouse = extractHouseNumber(query);
   const hasExact = wantedHouse && items.some(item => hasExactHouseMatch(query, item));
-  const topHint = wantedHouse && !hasExact
-    ? `<div class="ac-hint">No encontré esa numeración exacta. Te muestro coincidencias de calle cercanas.</div>`
+  const topHint = !isRouteKmQuery(query) && wantedHouse && !hasExact
+    ? `<div class="ac-hint">No encontré esa numeración exacta. Te muestro coincidencias cercanas y, al presionar Enter, usaré la mejor opción disponible.</div>`
     : '';
 
   acList.innerHTML = topHint + items.map((item, i) => {
     const name = formatResultName(item);
     const sub  = formatResultSub(item);
-    const badge = hasExactHouseMatch(query, item)
-      ? `<div class="ac-item-sub" style="margin-top:4px;color:#1a6cf6;font-weight:600;">Coincidencia exacta</div>`
-      : '';
+    const badge = item.__isFallback
+      ? `<div class="ac-item-sub" style="margin-top:4px;color:#1a6cf6;font-weight:600;">Coincidencia por fallback interno</div>`
+      : hasExactHouseMatch(query, item)
+        ? `<div class="ac-item-sub" style="margin-top:4px;color:#1a6cf6;font-weight:600;">Coincidencia exacta</div>`
+        : (!isRouteKmQuery(query) && extractHouseNumber(query) && !hasExact && i === 0)
+          ? `<div class="ac-item-sub" style="margin-top:4px;color:#1a6cf6;font-weight:600;">Mejor coincidencia cercana</div>`
+          : '';
 
     return `<div class="ac-item" data-idx="${i}">
       <svg class="ac-item-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
@@ -1079,7 +1505,7 @@ function selectResult(item) {
     .openPopup();
 
   map.setView([lat, lon], 16);
-  hintEl.classList.add('hidden');
+  setHint('', false);
 }
 
 function normalizeText(value) {
@@ -1088,6 +1514,130 @@ function normalizeText(value) {
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .trim();
+}
+
+const ROUTE_KM_FALLBACK_EMBEDDED = [
+  {
+    id: 'ruta8-km45-lapalmita',
+    route: '8',
+    km: 45.5,
+    locality: 'La Palmita',
+    department: 'Canelones',
+    postcode: '15600',
+    lat: -34.6839974,
+    lon: -55.8027770,
+    display_name: 'Ruta 8 km 45.500, La Palmita, Canelones, Uruguay',
+    source_note: 'fallback interno'
+  }
+];
+
+let routeKmFallbackData = [...ROUTE_KM_FALLBACK_EMBEDDED];
+
+function isRouteKmQuery(value) {
+  const raw = String(value || '');
+  return /\bruta\b/i.test(raw) && /\bkm\.?\s*\d/i.test(raw);
+}
+
+function normalizeKmNumber(value) {
+  const raw = String(value || '').trim();
+  if (!raw) return null;
+  const digitsOnly = raw.replace(/[^\d]/g, '');
+  if (!digitsOnly) return null;
+
+  if (!/[\.,]/.test(raw) && digitsOnly.length >= 4) {
+    return parseInt(digitsOnly, 10) / 1000;
+  }
+
+  const normalized = raw.replace(',', '.');
+  const parsed = parseFloat(normalized);
+  return Number.isFinite(parsed) ? parsed : null;
+}
+
+function formatKmForDisplay(value) {
+  const km = Number(value);
+  if (!Number.isFinite(km)) return '';
+  const fixed = km.toFixed(3);
+  return fixed.replace(/\.0+$/, '').replace(/(\.\d*[1-9])0+$/, '$1');
+}
+
+function parseRouteKmQuery(value) {
+  const raw = String(value || '');
+  const routeMatch = raw.match(/\bruta\s+([a-z0-9]+)/i);
+  const kmMatch = raw.match(/\bkm\.?\s*([\d]+(?:[\.,]\d+)?)/i);
+
+  if (!routeMatch || !kmMatch) return null;
+
+  const route = normalizeText(routeMatch[1]);
+  const km = normalizeKmNumber(kmMatch[1]);
+
+  if (!route || !Number.isFinite(km)) return null;
+
+  return { route, km };
+}
+
+function fallbackItemFromEntry(entry) {
+  return {
+    lat: String(entry.lat),
+    lon: String(entry.lon),
+    display_name: entry.display_name,
+    __isFallback: true,
+    __fallbackId: entry.id,
+    __fallbackLabel: entry.source_note || 'fallback interno',
+    __km: entry.km,
+    address: {
+      road: `Ruta ${entry.route}`,
+      village: entry.locality,
+      hamlet: entry.locality,
+      town: entry.locality,
+      state: entry.department,
+      postcode: entry.postcode,
+      country: 'Uruguay'
+    }
+  };
+}
+
+function searchRouteKmFallback(query) {
+  const parsed = parseRouteKmQuery(query);
+  if (!parsed) return [];
+
+  const rawNorm = normalizeText(query);
+  const matches = routeKmFallbackData.filter(entry => {
+    const entryRoute = normalizeText(entry.route);
+    if (entryRoute !== parsed.route) return false;
+
+    const kmDiff = Math.abs(Number(entry.km) - Number(parsed.km));
+    if (kmDiff > 0.8) return false;
+
+    const localityNorm = normalizeText(entry.locality || '');
+    const deptNorm = normalizeText(entry.department || '');
+
+    const localityOk = !localityNorm || !rawNorm || rawNorm.includes(localityNorm) || kmDiff <= 0.2;
+    const deptOk = !deptNorm || !rawNorm || rawNorm.includes(deptNorm) || true;
+
+    return localityOk && deptOk;
+  });
+
+  return matches.map(fallbackItemFromEntry);
+}
+
+async function loadExternalRouteKmFallback() {
+  try {
+    const res = await fetch('routes_km_fallback.json', { cache: 'no-store' });
+    if (!res.ok) return;
+    const data = await res.json();
+    if (!Array.isArray(data) || !data.length) return;
+
+    const existing = new Set(routeKmFallbackData.map(item => item.id));
+    for (const item of data) {
+      if (!item || !item.id || existing.has(item.id)) continue;
+      if (!Number.isFinite(Number(item.lat)) || !Number.isFinite(Number(item.lon))) continue;
+      routeKmFallbackData.push(item);
+      existing.add(item.id);
+    }
+  } catch {
+    // archivo opcional; si no existe o el navegador no permite fetch local,
+    // se sigue usando el fallback embebido.
+  }
 }
 
 function getResultDept(address = {}) {
@@ -1178,10 +1728,13 @@ function syncFiltersFromResult(item) {
 // ═══════════════════════════════════════════════════════════════════
 
 function preprocessAddress(raw) {
-  let q = String(raw || '');
+  let q = expandCommonAbbreviations(raw);
 
   // NULL residual de bases de datos
   q = q.replace(/\bNULL\b/gi, '');
+
+  // Normalizar búsquedas por ruta + km para que Nominatim reciba un formato más estable.
+  q = q.replace(/\b(km\.?\s*)(\d{4,})(\b)/gi, (_, prefix, num) => `${prefix}${formatKmForDisplay(parseInt(num, 10) / 1000)}`);
 
   // Patrón combinado más común en UY: M123 S45 / M.123 S.45 / M 123 S 45
   q = q.replace(/\bM\.?\s*\d+[A-Za-z]?\s+S\.?\s*\d+[A-Za-z]?\b/gi, '');
@@ -1198,6 +1751,7 @@ function preprocessAddress(raw) {
 
   // SN / S/N / S N — sin número
   q = q.replace(/\bS\s*\/?\s*N\b/gi, '');
+  q = q.replace(/\bsin\s+numero\b/gi, '');
 
   // PADRON / PADRÓN + número
   q = q.replace(/\bPADR[OÓ]N\b\s*\d*/gi, '');
@@ -1205,12 +1759,11 @@ function preprocessAddress(raw) {
   // Nombres de casa entre comillas simples o con asteriscos
   q = q.replace(/'[^']{0,40}'/g, '');
 
-  // Números de padrón sueltos al final de formato "XXXXX" (5+ dígitos)
-  // Solo si aparecen aislados, no parte de un km o altura
-  // (no tocar km 123 ni alturas de calle de 4 dígitos o menos)
-  q = q.replace(/\b\d{5,}\b/g, '');
+  // Números largos sueltos (IDs/padrones) que no formen parte de una referencia km
+  q = q.replace(/(?<!km\.?\s)\b\d{5,}\b/gi, '');
 
-  // Limpiar comas y espacios duplicados
+  // Limpiar comas, barras y espacios duplicados
+  q = q.replace(/[;]+/g, ',');
   q = q.replace(/,\s*,+/g, ',');
   q = q.replace(/\s{2,}/g, ' ');
   q = q.replace(/^[\s,]+|[\s,]+$/g, '');
@@ -1261,54 +1814,58 @@ async function fetchSuggestions(q) {
   acList.innerHTML = `<div class="ac-hint">Buscando…</div>`;
   acList.classList.add('show');
   try {
-    // --- Preprocesar la query antes de buscar ---
-    const cleaned = preprocessAddress(q);
+    const selectedDept = deptEl.value.trim();
+    const selectedLoc  = locEl.value.trim();
+    const searchContext = getSearchContext(q);
+    const searchQueries = buildSearchQueries(q, selectedLoc, selectedDept);
+    const fallbackMatches = searchRouteKmFallback(searchQueries[0] || q);
 
-    // Auto-detectar localidad/dpto embebidos en la dirección y rellenar filtros
-    const currentDept = deptEl.value.trim();
-    const currentLoc  = locEl.value.trim();
-    if (!currentDept || !currentLoc) {
-      const { loc: detectedLoc, dept: detectedDept } = extractLocalityFromRaw(q);
-      if (!currentDept && detectedDept) {
-        deptEl.value = detectedDept;
-        populateLocs(detectedDept);
+    const merged = [];
+    const seen = new Set();
+
+    for (const query of searchQueries) {
+      const url = `https://nominatim.openstreetmap.org/search?q=${encodeURIComponent(query)}&countrycodes=uy&format=json&addressdetails=1&limit=8&accept-language=es`;
+      const res = await fetch(url);
+      const data = await res.json();
+
+      for (const item of data) {
+        const key = normalizeText(`${item.display_name}|${item.lat}|${item.lon}`);
+        if (!seen.has(key)) {
+          merged.push(item);
+          seen.add(key);
+        }
       }
-      if (!currentLoc && detectedLoc) {
-        locEl.value = detectedLoc;
+
+      if (merged.length >= 10) break;
+    }
+
+    for (const item of fallbackMatches) {
+      const key = normalizeText(`${item.display_name}|${item.lat}|${item.lon}`);
+      if (!seen.has(key)) {
+        merged.push(item);
+        seen.add(key);
       }
     }
 
-    const dept = deptEl.value.trim();
-    const loc  = locEl.value.trim();
+    const strictDeptNorm = normalizeText(selectedDept);
+    const strictLocNorm  = normalizeText(selectedLoc);
 
-    const parts = [cleaned];
-    if (loc) parts.push(loc);
-    if (dept) parts.push(dept);
-    parts.push('Uruguay');
-
-    const url = `https://nominatim.openstreetmap.org/search?q=${encodeURIComponent(parts.join(', '))}&countrycodes=uy&format=json&addressdetails=1&limit=10&accept-language=es`;
-    const res = await fetch(url);
-    const data = await res.json();
-
-    const deptNorm = normalizeText(dept);
-    const locNorm  = normalizeText(loc);
-
-    const filtered = data.filter(item => {
+    const filtered = merged.filter(item => {
       const address = item.address || {};
       const resultDept = normalizeText(getResultDept(address));
       const resultLoc  = normalizeText(getResultLoc(address));
       const display    = normalizeText(item.display_name);
 
-      const okDept = !deptNorm || resultDept.includes(deptNorm) || display.includes(deptNorm);
-      const okLoc  = !locNorm || resultLoc.includes(locNorm) || display.includes(locNorm);
+      const okDept = !strictDeptNorm || resultDept.includes(strictDeptNorm) || display.includes(strictDeptNorm);
+      const okLoc  = !strictLocNorm || resultLoc.includes(strictLocNorm) || display.includes(strictLocNorm);
 
       return okDept && okLoc;
     });
 
-    const ordered = [...filtered].sort((a, b) => scoreSuggestion(b, q) - scoreSuggestion(a, q));
+    const ordered = [...filtered].sort((a, b) => scoreSuggestion(b, q, searchContext) - scoreSuggestion(a, q, searchContext));
 
     acItems = ordered;
-    if (!ordered.length && (dept || loc)) {
+    if (!ordered.length && (selectedDept || selectedLoc)) {
       acList.innerHTML = `<div class="ac-hint">Sin resultados para los filtros seleccionados</div>`;
       acList.classList.add('show');
       return;
@@ -1330,7 +1887,7 @@ qEl.addEventListener('input', () => {
     cluster.clearLayers();
     filterMarkers = [];
     badgeEl.classList.remove('visible');
-    hintEl.classList.remove('hidden');
+    setHint(DEFAULT_HINT_TEXT, true);
     return;
   }
 
@@ -1343,6 +1900,12 @@ qEl.addEventListener('keydown', e => {
 
   if (e.key === 'Enter' && acItems.length > 0) {
     e.preventDefault();
+
+    if (isRouteKmQuery(qEl.value)) {
+      selectResult(acItems[0]);
+      return;
+    }
+
     const wantedHouse = extractHouseNumber(qEl.value);
 
     if (!wantedHouse) {
@@ -1357,8 +1920,7 @@ qEl.addEventListener('keydown', e => {
       return;
     }
 
-    acList.innerHTML = `<div class="ac-hint">No encontré esa numeración exacta. Elegí una sugerencia o probá con otra altura.</div>`;
-    acList.classList.add('show');
+    selectResult(acItems[0]);
   }
 });
 
@@ -1375,7 +1937,9 @@ document.getElementById('btnReset').addEventListener('click', () => {
   qEl.value = '';
   hasSelectedAddress = false;
   closeAC();
+  setPickPointMode(false);
   if (searchMarker) { map.removeLayer(searchMarker); searchMarker = null; }
+  if (pickedPointMarker) { map.removeLayer(pickedPointMarker); pickedPointMarker = null; }
   // Limpiar filtros
   deptEl.value = '';
   populateLocs('');
@@ -1383,7 +1947,7 @@ document.getElementById('btnReset').addEventListener('click', () => {
   cluster.clearLayers();
   filterMarkers = [];
   badgeEl.classList.remove('visible');
-  hintEl.classList.remove('hidden');
+  setHint(DEFAULT_HINT_TEXT, true);
   // Volver vista inicial
   map.setView([-32.8, -56.0], 6);
 });
