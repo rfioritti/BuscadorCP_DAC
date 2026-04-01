@@ -177,7 +177,7 @@
 
     /* Filtros */
     .filters-stack { display: flex; flex-direction: column; gap: 8px; }
-    /*.filter-row { }*/
+    .filter-row { }
     .filter-row .section-label { margin-bottom: 5px; }
 
     /* Badge contador */
@@ -1254,6 +1254,230 @@ function formatResultSub(item) {
   return String(item.display_name || '').split(',').slice(1, 5).join(',').trim();
 }
 
+function isIntersectionQuery(value) {
+  const raw = normalizeText(value);
+  if (!raw) return false;
+  if (/\bruta\b/.test(raw) && /\bkm\b/.test(raw)) return false;
+  if (raw.includes('&') || /\besquina\b/.test(raw)) return true;
+
+  const mainPart = raw.split(',')[0] || raw;
+  if (!/\sy\s/.test(mainPart)) return false;
+
+  const parsed = parseIntersectionQuery(value);
+  return !!(parsed && parsed.streetA && parsed.streetB);
+}
+
+function parseIntersectionQuery(value) {
+  const raw = String(value || '').trim();
+  if (!raw) return null;
+
+  const expanded = expandCommonAbbreviations(raw)
+    .replace(/\s*&\s*/gi, ' y ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  const mainPart = expanded.split(',')[0].trim();
+  const normalizedMain = normalizeText(mainPart).replace(/\besquina\b/g, ' y ').replace(/\s+/g, ' ').trim();
+  const parts = normalizedMain.split(/\s+y\s+/i).map(s => s.trim()).filter(Boolean);
+
+  if (parts.length < 2) return null;
+
+  const streetA = parts[0];
+  const streetB = parts[1];
+
+  if (streetA.length < 2 || streetB.length < 2) return null;
+
+  const inferred = extractLocalityFromRaw(raw);
+  return {
+    streetA,
+    streetB,
+    loc: inferred.loc || '',
+    dept: inferred.dept || ''
+  };
+}
+
+function buildStreetOnlyQueries(street, selectedLoc = '', selectedDept = '') {
+  const inferred = extractLocalityFromRaw(`${street}, ${selectedLoc}, ${selectedDept}`);
+  const loc = selectedLoc || inferred.loc || '';
+  const dept = selectedDept || inferred.dept || '';
+  const base = removeGenericStreetPrefix(expandCommonAbbreviations(street)).replace(/\s{2,}/g, ' ').trim() || street;
+  const queries = [];
+  const seen = new Set();
+
+  function pushQuery(parts) {
+    const q = parts.filter(Boolean).join(', ').replace(/\s{2,}/g, ' ').trim();
+    if (!q) return;
+    const key = normalizeText(q);
+    if (seen.has(key)) return;
+    seen.add(key);
+    queries.push(q);
+  }
+
+  pushQuery([base, loc, dept, 'Uruguay']);
+  if (loc && dept) pushQuery([base, loc, 'Uruguay']);
+  if (dept) pushQuery([base, dept, 'Uruguay']);
+  pushQuery([base, 'Uruguay']);
+
+  return queries.slice(0, 4);
+}
+
+async function fetchNominatimQueries(queries, limit = 8) {
+  const merged = [];
+  const seen = new Set();
+
+  for (const query of queries) {
+    const url = `https://nominatim.openstreetmap.org/search?q=${encodeURIComponent(query)}&countrycodes=uy&format=json&addressdetails=1&limit=${limit}&accept-language=es`;
+    const res = await fetch(url);
+    const data = await res.json();
+
+    for (const item of data) {
+      const key = normalizeText(`${item.display_name}|${item.lat}|${item.lon}`);
+      if (!seen.has(key)) {
+        merged.push(item);
+        seen.add(key);
+      }
+    }
+
+    if (merged.length >= limit * 2) break;
+  }
+
+  return merged;
+}
+
+function distanceMeters(lat1, lon1, lat2, lon2) {
+  const R = 6371000;
+  const toRad = d => d * Math.PI / 180;
+  const dLat = toRad(lat2 - lat1);
+  const dLon = toRad(lon2 - lon1);
+  const a =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) *
+    Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(a));
+}
+
+function midpointCoords(lat1, lon1, lat2, lon2) {
+  return {
+    lat: (Number(lat1) + Number(lat2)) / 2,
+    lon: (Number(lon1) + Number(lon2)) / 2
+  };
+}
+
+function getBestIntersectionLocality(a = {}, b = {}) {
+  return (
+    a.city || a.town || a.village || a.hamlet || a.suburb || a.neighbourhood ||
+    b.city || b.town || b.village || b.hamlet || b.suburb || b.neighbourhood || ''
+  );
+}
+
+async function buildIntersectionCandidates(raw, selectedLoc = '', selectedDept = '') {
+  const parsed = parseIntersectionQuery(raw);
+  if (!parsed) return [];
+
+  const loc = selectedLoc || parsed.loc || '';
+  const dept = selectedDept || parsed.dept || '';
+
+  const queriesA = buildStreetOnlyQueries(parsed.streetA, loc, dept);
+  const queriesB = buildStreetOnlyQueries(parsed.streetB, loc, dept);
+
+  const [resultsA, resultsB] = await Promise.all([
+    fetchNominatimQueries(queriesA, 6),
+    fetchNominatimQueries(queriesB, 6)
+  ]);
+
+  const ctxLocNorm = normalizeText(loc);
+  const ctxDeptNorm = normalizeText(dept);
+  const streetANorm = normalizeText(parsed.streetA);
+  const streetBNorm = normalizeText(parsed.streetB);
+
+  const filteredA = resultsA.filter(item => {
+    const address = item.address || {};
+    const display = normalizeText(item.display_name || '');
+    const resDept = normalizeText(getResultDept(address));
+    const resLoc = normalizeText(getResultLoc(address));
+    const road = normalizeText(getRoadCandidateFromItem(item));
+
+    const deptOk = !ctxDeptNorm || resDept.includes(ctxDeptNorm) || display.includes(ctxDeptNorm);
+    const locOk = !ctxLocNorm || resLoc.includes(ctxLocNorm) || display.includes(ctxLocNorm);
+    const streetOk = road.includes(streetANorm) || countTokenOverlap(getStreetTokens(parsed.streetA), getStreetTokens(`${road} ${display}`)) > 0;
+    return deptOk && locOk && streetOk;
+  });
+
+  const filteredB = resultsB.filter(item => {
+    const address = item.address || {};
+    const display = normalizeText(item.display_name || '');
+    const resDept = normalizeText(getResultDept(address));
+    const resLoc = normalizeText(getResultLoc(address));
+    const road = normalizeText(getRoadCandidateFromItem(item));
+
+    const deptOk = !ctxDeptNorm || resDept.includes(ctxDeptNorm) || display.includes(ctxDeptNorm);
+    const locOk = !ctxLocNorm || resLoc.includes(ctxLocNorm) || display.includes(ctxLocNorm);
+    const streetOk = road.includes(streetBNorm) || countTokenOverlap(getStreetTokens(parsed.streetB), getStreetTokens(`${road} ${display}`)) > 0;
+    return deptOk && locOk && streetOk;
+  });
+
+  const candidates = [];
+  const seen = new Set();
+
+  for (const a of filteredA.slice(0, 6)) {
+    for (const b of filteredB.slice(0, 6)) {
+      const roadA = normalizeText(getRoadCandidateFromItem(a));
+      const roadB = normalizeText(getRoadCandidateFromItem(b));
+      if (roadA && roadB && roadA === roadB) continue;
+
+      const latA = Number(a.lat), lonA = Number(a.lon), latB = Number(b.lat), lonB = Number(b.lon);
+      if (![latA, lonA, latB, lonB].every(Number.isFinite)) continue;
+
+      const distance = distanceMeters(latA, lonA, latB, lonB);
+      if (distance > 2500) continue;
+
+      const midpoint = midpointCoords(latA, lonA, latB, lonB);
+      const cp = getPostalCodeFromJson(midpoint.lat, midpoint.lon) || a.address?.postcode || b.address?.postcode || '';
+      const bestLoc = getBestIntersectionLocality(a.address || {}, b.address || {}) || loc;
+      const bestDept = getResultDept(a.address || {}) || getResultDept(b.address || {}) || dept || 'Uruguay';
+
+      let pairScore = 0;
+      if (distance <= 120) pairScore += 90;
+      else if (distance <= 350) pairScore += 70;
+      else if (distance <= 800) pairScore += 45;
+      else pairScore += 20;
+
+      if (ctxLocNorm) {
+        const bestLocNorm = normalizeText(bestLoc);
+        if (bestLocNorm && (bestLocNorm.includes(ctxLocNorm) || ctxLocNorm.includes(bestLocNorm))) pairScore += 40;
+      }
+      if (ctxDeptNorm) {
+        const bestDeptNorm = normalizeText(bestDept);
+        if (bestDeptNorm && (bestDeptNorm.includes(ctxDeptNorm) || ctxDeptNorm.includes(bestDeptNorm))) pairScore += 30;
+      }
+
+      const key = `${Math.round(midpoint.lat * 10000)}|${Math.round(midpoint.lon * 10000)}|${normalizeText(bestLoc)}|${normalizeText(bestDept)}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+
+      candidates.push({
+        lat: String(midpoint.lat),
+        lon: String(midpoint.lon),
+        display_name: `${parsed.streetA} y ${parsed.streetB}, ${bestLoc || loc || ''}, ${bestDept || dept || 'Uruguay'}`.replace(/\s+,/g, ',').replace(/,\s*,/g, ', ').replace(/,\s*Uruguay,\s*Uruguay/i, ', Uruguay'),
+        __isSyntheticIntersection: true,
+        __intersectionDistance: distance,
+        __pairScore: pairScore,
+        address: {
+          road: `${parsed.streetA} y ${parsed.streetB}`,
+          city: bestLoc,
+          town: bestLoc,
+          village: bestLoc,
+          state: bestDept,
+          postcode: cp,
+          country: 'Uruguay'
+        }
+      });
+    }
+  }
+
+  return candidates.sort((a, b) => (b.__pairScore || 0) - (a.__pairScore || 0)).slice(0, 4);
+}
+
 const SEARCH_STOPWORDS = new Set([
   'avenida','av','avda','bulevar','boulevard','blvd','calle','ruta','km','doctor','dr','general','gral',
   'brigadier','brig','presidente','bulevar','rambla','camino','esquina','entre','departamento','uruguay',
@@ -1436,6 +1660,15 @@ function scoreSuggestion(item, query, context = null) {
     if (displayNorm.includes(' y ') || displayNorm.includes('esquina')) score += 12;
   }
 
+  if (item.__isSyntheticIntersection && isIntersectionQuery(query)) {
+    score += 140;
+    if (Number.isFinite(Number(item.__intersectionDistance))) {
+      const d = Number(item.__intersectionDistance);
+      if (d <= 120) score += 40;
+      else if (d <= 350) score += 25;
+    }
+  }
+
   if (item.__isFallback) score += 15;
   return score;
 }
@@ -1456,13 +1689,15 @@ function renderAC(items, query = '') {
   acList.innerHTML = topHint + items.map((item, i) => {
     const name = formatResultName(item);
     const sub  = formatResultSub(item);
-    const badge = item.__isFallback
-      ? `<div class="ac-item-sub" style="margin-top:4px;color:#1a6cf6;font-weight:600;">Coincidencia por fallback interno</div>`
-      : hasExactHouseMatch(query, item)
-        ? `<div class="ac-item-sub" style="margin-top:4px;color:#1a6cf6;font-weight:600;">Coincidencia exacta</div>`
-        : (!isRouteKmQuery(query) && extractHouseNumber(query) && !hasExact && i === 0)
-          ? `<div class="ac-item-sub" style="margin-top:4px;color:#1a6cf6;font-weight:600;">Mejor coincidencia cercana</div>`
-          : '';
+    const badge = item.__isSyntheticIntersection
+      ? `<div class="ac-item-sub" style="margin-top:4px;color:#1a6cf6;font-weight:600;">Intersección estimada</div>`
+      : item.__isFallback
+        ? `<div class="ac-item-sub" style="margin-top:4px;color:#1a6cf6;font-weight:600;">Coincidencia por fallback interno</div>`
+        : hasExactHouseMatch(query, item)
+          ? `<div class="ac-item-sub" style="margin-top:4px;color:#1a6cf6;font-weight:600;">Coincidencia exacta</div>`
+          : (!isRouteKmQuery(query) && extractHouseNumber(query) && !hasExact && i === 0)
+            ? `<div class="ac-item-sub" style="margin-top:4px;color:#1a6cf6;font-weight:600;">Mejor coincidencia cercana</div>`
+            : '';
 
     return `<div class="ac-item" data-idx="${i}">
       <svg class="ac-item-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
@@ -1819,24 +2054,29 @@ async function fetchSuggestions(q) {
     const searchContext = getSearchContext(q);
     const searchQueries = buildSearchQueries(q, selectedLoc, selectedDept);
     const fallbackMatches = searchRouteKmFallback(searchQueries[0] || q);
+    const intersectionMatches = isIntersectionQuery(q)
+      ? await buildIntersectionCandidates(q, selectedLoc || searchContext.loc || '', selectedDept || searchContext.dept || '')
+      : [];
 
     const merged = [];
     const seen = new Set();
 
-    for (const query of searchQueries) {
-      const url = `https://nominatim.openstreetmap.org/search?q=${encodeURIComponent(query)}&countrycodes=uy&format=json&addressdetails=1&limit=8&accept-language=es`;
-      const res = await fetch(url);
-      const data = await res.json();
-
-      for (const item of data) {
-        const key = normalizeText(`${item.display_name}|${item.lat}|${item.lon}`);
-        if (!seen.has(key)) {
-          merged.push(item);
-          seen.add(key);
-        }
+    for (const item of intersectionMatches) {
+      const key = normalizeText(`${item.display_name}|${item.lat}|${item.lon}`);
+      if (!seen.has(key)) {
+        merged.push(item);
+        seen.add(key);
       }
+    }
 
-      if (merged.length >= 10) break;
+    const remoteMatches = await fetchNominatimQueries(searchQueries, 8);
+
+    for (const item of remoteMatches) {
+      const key = normalizeText(`${item.display_name}|${item.lat}|${item.lon}`);
+      if (!seen.has(key)) {
+        merged.push(item);
+        seen.add(key);
+      }
     }
 
     for (const item of fallbackMatches) {
