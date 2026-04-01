@@ -1,0 +1,10017 @@
+[
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "BALTASAR BRUM",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "BELLA UNION",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "BERNABE RIVERA",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "CAINSA",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "CAINZA CAMPO 3",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "CALNU",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "CAMAÑO",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "CATALAN GRANDE",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "CATALAN VOLCAN",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "CERRITO",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "CERRO EJIDO",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "CERRO SAN EUGENIO",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "CERRO SIGNORELLI",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "CHIFLERO",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "COLONIA ESPAÑA",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "COLONIA ESTRELLA",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "COLONIA JOSE ARTIGAS",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "COLONIA PALMA",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "COLONIA PINTADO",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "COLONIA VIÑAR",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "CORONADO",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "CUAREIM",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "CUARO",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "DIEGO LAMAS",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "ESTIBA",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "FAGUNDEZ",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "FRANQUIA",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "GUYUBIRA",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "JAVIER DE VIANA",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "LA BOLSA",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "LAS PIEDRAS",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "LENGUAZO",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "MENESES",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "MONES QUINTELA",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "PAGUERO",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "PALMA SOLA",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "PAREDON",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "PASO CAMPAMENTO",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "PASO DE LA CRUZ",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "PASO DE LEON",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "PASO DE RAMOS",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "PASO FARIAS",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "PATITAS",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "PIEDRA PINTADA",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "PINTADITO",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "PINTADO",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "PINTADO GRANDE",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "PORT. DE HIERRO Y CAMPODONICO",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "RINCON DE PACHECO",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "SARANDI DE CUARO",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "SARANDI DE YACUY",
+    "cp": "50200"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "SEQUEIRA",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "TAMANDUA",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "TARUMAN",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "TOMAS GOMENSORO",
+    "cp": "55100"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "TOPADOR",
+    "cp": "55000"
+  },
+  {
+    "departamento": "ARTIGAS",
+    "localidad": "ZANJA ARUERA",
+    "cp": "55000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "AEROPUERTO INTERNACIONAL DE CARRASCO",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "AGUAS CORRIENTES",
+    "cp": "90200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "ALTOS DE LA TAHONA",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "ARAMINDA",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "ARENAL",
+    "cp": "91200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "ARGENTINO",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "ATLANTIDA",
+    "cp": "15200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRA DE CARRASCO",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRA DE LA PEDRERA",
+    "cp": "91600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRA DEL TALA",
+    "cp": "91300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRANCAS COLORADAS",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRIO ARTIGAS",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRIO BENZO",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRIO COPOLA",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRIO DEL LIBERTADOR",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRIO LA LUCHA",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRIO LOS PANORAMAS",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRIO MONTERREY",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRIO OBRERO",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRIO PRETTI",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRIO REMANSO",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRIO SAN CRISTOBAL",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRIO SANTA RITA",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRIO TRAVERSO",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARRIO VILLA MURCIA",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BARROS BLANCOS",
+    "cp": "15500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BELLO HORIZONTE",
+    "cp": "15300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "B.H.U.",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BIARRITZ",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BLANCO",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "BOLIVAR",
+    "cp": "96200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CAMINO DE LA CADENA",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CAMINO DODERA",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CAMINO LLOVERAS",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CAMPO MILITAR",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CANELON CHICO",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CANELON CHICO AL CENTRO",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CANELON CHICO DE PROGRESO",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CANELONES",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CANELON GRANDE",
+    "cp": "91400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CANELON GRANDE DE PACHECO",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CANELON GRANDE NORTE",
+    "cp": "91300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CAÑADA CARDOZO",
+    "cp": "91300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CAÑADA DE MONTAÑO",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CAÑADA GRANDE",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CAÑADA PRUDENCIO",
+    "cp": "91100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CAPILLA DE CELLA",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CARMEL",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CARRASCO DEL SAUCE",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CASARINO",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CERRILLOS AL OESTE",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CERRILLOS AL SUR",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CITY GOLF",
+    "cp": "15200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CIUDAD DE LA COSTA",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COCHENGO",
+    "cp": "91600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COLINAS DE CARRASCO",
+    "cp": "15500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COLINAS DE SOLYMAR",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COLONIA LAMAS",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COLONIA NICOLICH",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COLORADO CHICO",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COLORADO Y BRUJAS",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTA AZUL",
+    "cp": "15300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTA DEL PANTANOSO",
+    "cp": "91400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTA DEL SAUCE",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTA DEL TALA ESTE",
+    "cp": "91200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTA DEL TALA NORTE",
+    "cp": "91100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTA DE PANDO",
+    "cp": "91600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTA DE PANDO OLMOS",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTA DE PANDO SAN BAUTISTA",
+    "cp": "91200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTA DE PANDO SAN JACINTO",
+    "cp": "91400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTAS DEL COLORADO",
+    "cp": "91300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTAS DEL COLORADO ESTE",
+    "cp": "91200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTAS DEL TALA",
+    "cp": "91300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTAS DE PEDERNAL",
+    "cp": "91800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTAS DE SANTA LUCIA",
+    "cp": "96200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTAS DE SOLIS",
+    "cp": "91600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "COSTA Y GUILLAMON",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CRUZ DE LOS CAMINOS",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CUCHILLA ALTA",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CUCHILLA ALTA Y EL GALEON",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CUCHILLA CABO DE HORNOS",
+    "cp": "91700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CUCHILLA DE MACHIN",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CUCHILLA DE ROCHA",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CUCHILLA DE SIERRA",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CUCHILLA DE ZEBALLOS",
+    "cp": "91700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CUCHILLA VERDE",
+    "cp": "90200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CUEVA DEL TIGRE",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "CUMBRES DE CARRASCO",
+    "cp": "15500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "DOCTOR FRANCISCO SOCA",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "ECHEVARRIA",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "EL BOSQUE",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "EL BOSQUE DE LAGOMAR",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "EL BOSQUE DE SOLYMAR",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "EL COLORADO",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "EL COLORADO DE MIGUES",
+    "cp": "91700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "EL COLORADO SAN BAUTISTA",
+    "cp": "91200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "EL CUADRO",
+    "cp": "91200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "EL DORADO",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "EL GALEON",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "EL PINAR",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "EMPALME DOGLIOTTI",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "EMPALME NICOLICH",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "EMPALME OLMOS",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "EMPALME SAUCE",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "ESQUINA GONZALEZ",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "ESTACION ATLANTIDA",
+    "cp": "15200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "ESTACION LA FLORESTA",
+    "cp": "15300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "ESTACION MIGUES",
+    "cp": "91700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "ESTACION PEDRERA",
+    "cp": "91600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "ESTACION PIEDRAS DE AFILAR",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "ESTACION TAPIA",
+    "cp": "91600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "ESTANQUE DE PANDO",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "FELICIANO",
+    "cp": "91800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "FORTIN DE SANTA ROSA",
+    "cp": "15100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "FRACC. CAMINO MALDONADO",
+    "cp": "15500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "FRACC. CNO. ANDALUZ Y R.84",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "FRACC. PROGRESO",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "FRACC. SOBRE RUTA 74",
+    "cp": "15500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "GUAZUVIRA",
+    "cp": "15300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "GUAZUVIRA NUEVO",
+    "cp": "15300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "HARAS DEL LAGO",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "INSTITUTO ADVENTISTA",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "JARDINES DE PANDO",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "JAUREGUIBERRY",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "JOAQUIN SUAREZ",
+    "cp": "15500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "JUANICO",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LA ASUNCION",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LA CHINCHILLA",
+    "cp": "15200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LA FLORESTA",
+    "cp": "15300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LAGO JARDIN DEL BOSQUE",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LAGOMAR",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LA MONTAÑESA",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LA PALMITA",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LA PALOMA",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LA PAZ",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LAS BRUJAS",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LAS HIGUERITAS",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LAS PIEDRAS",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LAS RANAS",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LAS TOSCAS",
+    "cp": "15200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LAS VEGAS",
+    "cp": "15300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LAS VIOLETAS",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LA TOTORA",
+    "cp": "91600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LA TUNA",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LOMAS DE CARRASCO",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LOMAS DE SOLYMAR",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LOMAS DE TOLEDO",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LOS CEIBOS",
+    "cp": "90200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LOS CERRILLOS",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LOS HORNOS",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "LOS TITANES",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "MACANA",
+    "cp": "91800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "MARGAT",
+    "cp": "90200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "MARINDIA",
+    "cp": "15100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "MATAOJO",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "MATA SIETE",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "MEDANOS DE SOLYMAR",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "MELGAREJO",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "MELILLA",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "MIGUES",
+    "cp": "91700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "MIRADOR DE LA TAHONA",
+    "cp": "15500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "MONACO DE CARRASCO",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "MONTES",
+    "cp": "91700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "MONTES DE SOLYMAR",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "MURIALDO",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "NATALY",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "NEPTUNIA",
+    "cp": "15100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "NUTRIAS",
+    "cp": "91800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "OLMOS",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PANDO",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PANTANOSO",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PANTANOSO DEL SAUCE",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PARADA CABRERA",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PARADOR TAJES",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PARQUE CARRASCO",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PARQUE DEL PLATA",
+    "cp": "15300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PARQUE DE SOLYMAR",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PARQUE MIRAMAR",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO ARBELO",
+    "cp": "30100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO CARRASCO",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO DE CUELLO",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO DE LA CADENA",
+    "cp": "91300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO DE LA PALOMA",
+    "cp": "91400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO DE LA SALAMANCA",
+    "cp": "91800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO DE LAS TOSCAS",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO DEL BOTE",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO DEL COLORADO",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO DEL MEDIO",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO DE LOS ALAMOS",
+    "cp": "90200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO DE LOS DIFUNTOS",
+    "cp": "91200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO DE LOS FRANCOS",
+    "cp": "90200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO DEL SORDO",
+    "cp": "90200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO DE PACHE",
+    "cp": "90200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO ESPINOSA",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO PALOMEQUE",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PASO RIVERO DE VEJIGAS",
+    "cp": "91800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PEDERNAL",
+    "cp": "91800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PEDERNAL CHICO",
+    "cp": "91800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PEDERNAL GRANDE",
+    "cp": "91700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PIEDRA DEL TORO",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PIEDRAS DE AFILAR",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PIEDRA SOLA",
+    "cp": "91600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PIEDRITAS",
+    "cp": "91800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PIEDRITAS DE SUAREZ",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PINAMAR",
+    "cp": "15100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PINAMAR - PINEPARK",
+    "cp": "15100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PINARES DE SOLYMAR",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PINE PARK",
+    "cp": "15100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PONCE MATA SIETE",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "POQUITOS",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PROGRESO",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUEBLO CASTELLANOS",
+    "cp": "91200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUENTE DE BRUJAS",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUNTAS DE BRUJAS",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUNTAS DE CANELON CHICO",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUNTAS DE CAÑADA CARDOZO",
+    "cp": "91300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUNTAS DE CAÑADA GRANDE",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUNTAS DE COCHENGO",
+    "cp": "91600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUNTAS DEL ARENAL",
+    "cp": "91700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUNTAS DE LAS VIOLETAS",
+    "cp": "91200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUNTAS DE MATA SIETE",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUNTAS DE PANTANOSO",
+    "cp": "91400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUNTAS DE PANTANOSO ESTE",
+    "cp": "91400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUNTAS DE PEDRERA",
+    "cp": "91600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUNTAS DE TOLEDO",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "PUNTAS DE VEJIGAS",
+    "cp": "91800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "QUINTA LOS HORNEROS",
+    "cp": "15500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "QUINTAS DEL BOSQUE",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "RANCHERIOS DE PONCE",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "RINCON DE CARRASCO",
+    "cp": "15500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "RINCON DEL COLORADO",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "RINCON DEL CONDE",
+    "cp": "91100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "RINCON DEL GIGANTE",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "RINCON DE PANDO",
+    "cp": "15100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "RINCON DE PORTEZUELO",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "RINCON DE VELAZQUEZ",
+    "cp": "90200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "RINCON DE VIDAL",
+    "cp": "90200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SALINAS",
+    "cp": "15100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SAN ANTONIO",
+    "cp": "91300"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SAN BAUTISTA",
+    "cp": "91200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SAN JACINTO",
+    "cp": "91600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SAN JOSE DE CARRASCO",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SAN LUIS",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SAN PEDRO",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SAN RAMON",
+    "cp": "91100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SANTA ANA",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SANTA LUCIA",
+    "cp": "90200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SANTA LUCIA DEL ESTE",
+    "cp": "15400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SANTA ROSA",
+    "cp": "91400"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SANTA TERESITA",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SANTOS LUGARES",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SARANDI DE MIGUES",
+    "cp": "91700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SAUCE",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SAUCE DE SOLIS",
+    "cp": "30100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SAUCE SOLO",
+    "cp": "91700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SAUCE SOLO DE MIGUES",
+    "cp": "91700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SAUCE SOLO DE MONTES",
+    "cp": "91700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SEIS HERMANOS",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SHANGRILA",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SOFIA SANTOS",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SOLIS CHICO",
+    "cp": "91700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SOLIS CHICO DE MIGUES",
+    "cp": "91700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SOLYMAR",
+    "cp": "15800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "SOSA DIAZ",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "TALA",
+    "cp": "91800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "TALITA",
+    "cp": "91600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "TOLEDO",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "TOTORAL DEL SAUCE",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VEJIGAS",
+    "cp": "91800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VEJIGAS DE SAN RAMON",
+    "cp": "91100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VEJIGAS DE TALA",
+    "cp": "91800"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VIEJO MOLINO SAN BERNARDO",
+    "cp": "15600"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA AEROPARQUE",
+    "cp": "15500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA AREJO",
+    "cp": "90000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA ARGENTINA",
+    "cp": "15200"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA CRESPO Y SAN ANDRES",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA EL TATO",
+    "cp": "15500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA ENCANTADA",
+    "cp": "90100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA FELICIDAD",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA FORESTI",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA FORTUNA",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA GABI",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA HADITA",
+    "cp": "15500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA HUERTOS DE TOLEDO",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA JUANA",
+    "cp": "15100"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA JUANITA",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA LOS ALPES",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA MARINA",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA MOLFINO",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA NUEVA",
+    "cp": "91500"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA PAZ S.A.",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA PRADOS DE TOLEDO",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA SAN CONO",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA SAN FELIPE",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA SAN JOSE",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VILLA VALVERDE",
+    "cp": "15700"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VINA DEL MAR",
+    "cp": "15000"
+  },
+  {
+    "departamento": "CANELONES",
+    "localidad": "VISTA LINDA",
+    "cp": "15900"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "ACEGUA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "AGUIRRE",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "AMARILLO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "ARACHANIA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "ARBOLITO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "AREVALO",
+    "cp": "35300"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "ARROYO MALO",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "ARROZAL CESARONE",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "ARROZAL ROSALES",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "ASPEREZAS",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "BAÑADO DE LAS PAJAS",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "BAÑADO DE MEDINA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "BARRA DEL SAUCE",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "BARRA DEL TACUARI",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "BARRIO LA VINCHUCA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "BARRIO LOPEZ BENITEZ",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "BERACHI",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "BUENA VISTA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CALERA DE RECALDE",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CAMPAMENTO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CAÑADA BRAVA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CAÑADA DE SANTOS",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CAÑADA GRANDE",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CAÑADA SARANDI",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CAÑITAS",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CASA DE LAS CRONICAS",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CASERIO LAS CAÑAS",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CEMENTERIO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CENTURION",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CERRO DE LAS CUENTAS",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CHACRAS DE MELO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "COIMBRA",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "COLONIA CERES",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "COLONIA MARIA TERESA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "COLONIA OROZCO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CONVENTOS",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CORRAL DE PIEDRA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CRUZ DE PIEDRA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CUCHILLA CAMBOTA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CUCHILLA DEL CARMEN",
+    "cp": "35300"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CUCHILLA DEL PARAISO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CUCHILLA DE MELO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "CUCHILLA PERALTA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "DURAZNERO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "ESCUELA DE AGRONOMIA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "ESPERANZA",
+    "cp": "35300"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "FALDA DE SIERRA DE LOS RIOS",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "FRAILE MUERTO",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "GANEN",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "GARAO",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "GRANJA DE ACEGUA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "GRANJA PALLERO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "GUAZUNAMBI",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "HIPODROMO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "INFIERNILLO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "ISIDORO NOBLIA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "LA CORONILLA",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "LA GLORIA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "LAGO MERIN",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "LAGUNA DEL JUNCO",
+    "cp": "36100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "LA MICAELA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "LA MINA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "LA PEDRERA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "LAS LIMAS",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "LOS CERROS",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "MANGRULLO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "MARIA ISABEL",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "MAZANGANO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "MELO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "MINUANO DE ACEGUA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "MISTERIO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "MONTECITO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "NANDO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "ÑANGAPIRE",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PANTEON",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PASO DE LA CRUZ",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PASO DE LAS TROPAS",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PASO DE LAS YEGUAS",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PASO DE LOS CARROS",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PASO MELO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PASO PEREIRA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PEÑAROL",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PICADA DE MAYA",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PICADA DE SALOME",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PIEDRA ALTA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PIÑEIRO",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PLACIDO ROSAS",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "POBLADO URUGUAY",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PRESIDENTE DOCTOR GETULIO VARGAS",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PUENTE NEGRO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PUNTAS DE AMARILLO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PUNTAS DE LA MINA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PUNTAS DEL SAUCE",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PUNTAS DE MOLLES",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PUNTAS DE PALLEROS",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "PUNTAS DE TACUARI",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "QUEBRACHO",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "RAMON TRIGO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "RINCON DE CONTRERAS",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "RINCON DE LA URBANA",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "RINCON DE LOS CORONELES",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "RINCON DE LOS OLIVERA",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "RINCON DE PAIVA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "RINCON DE PY",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "RINCON DE SUAREZ",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "RINCON DE TACUARI",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "RIO BRANCO",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "RODRIGUEZ",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "SALDAÑAS",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "SANCHEZ",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "SAN DIEGO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "SAN SERVANDO",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "SANTA TERESA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "SARANDI DE ACEGUA",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "SARANDI DE BARCELO",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "SARANDI DE YAGUARON",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "SAUCE DE CONVENTOS",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "SOTO GORO",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "TOLEDO",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "TRES BOLICHES",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "TRES ISLAS",
+    "cp": "36200"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "TUPAMBAE",
+    "cp": "36100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "URUGUAY",
+    "cp": "37100"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "VILLA VIÑOLES",
+    "cp": "37000"
+  },
+  {
+    "departamento": "CERRO LARGO",
+    "localidad": "WENCESLAO SILVERA",
+    "cp": "36200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "AGRACIADA",
+    "cp": "70700"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "ARRIVILLAGA",
+    "cp": "70500"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "ARTILLEROS",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "BARKER",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "BARKER NORTE",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "BARRANCAS COLORADAS",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "BARRIO MENDAÑA",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "BARRIO OLIMPICO",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "BELGRANO NORTE",
+    "cp": "70700"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "BELGRANO SUR",
+    "cp": "70700"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "BLANCA ARENA",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "BOCA DEL ROSARIO",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "BOCA DEL ROSARIO OESTE",
+    "cp": "70500"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "BONJOUR",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "BRISAS DEL PLATA",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "BUENA HORA",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "CAMPAMENTO ARTIGAS",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "CAMPANA",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "CARMELO",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "CASERIO EL CERRO",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "CERRO CARMELO",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "CERRO DE LAS ARMAS",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "CERROS DE SAN JUAN",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "CERROS NEGROS",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "CHICO TORINO",
+    "cp": "70400"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COLONIA ARRUE",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COLONIA COSMOPOLITA",
+    "cp": "70500"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COLONIA DEL SACRAMENTO",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COLONIA ESPAÑOLA",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COLONIA ESTRELLA",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COLONIA MIGUELETE",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COLONIA PEIRANO",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COLONIA QUEVEDO",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COLONIA SARANDI",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COLONIA TALICE",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COLONIA VALDENSE",
+    "cp": "70400"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "CONCHILLAS",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "CONCORDIA",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COSTA DE COLLA AL ESTE",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COSTA DEL NAVARRO",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COSTA DE ROSARIO",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COSTA DE TARARIRAS",
+    "cp": "70600"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COSTA DE VACAS",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COSTAS DE JUAN GONZALEZ",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COSTAS DE POLONIA",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "COSTAS DE SAN JUAN",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "CUFRE",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "CURUPI",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "EL BAÑADO",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "EL CAÑO",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "EL CERRO",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "EL CHILENO",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "EL CUADRO",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "EL ENSUEÑO",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "EL FARO",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "EL GENERAL",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "EL QUINTON",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "EL SEMILLERO",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "ESTACION EXPERIMENTAL \"LA ESTANZUELA\"",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "ESTANCIA ANCHORENA",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "FLORENCIO SANCHEZ",
+    "cp": "75200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "GIL",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "JUAN CARLOS CASEROS",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "JUAN GONZALEZ",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "JUAN JACKSON",
+    "cp": "75200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "JUAN LACAZE",
+    "cp": "70500"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "LA ESTANZUELA",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "LAGUNA DE LOS PATOS",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "LA HORQUETA",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "LA PAZ",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "LAS CHISPAS",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "LAS FLORES",
+    "cp": "70700"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "LA SIERRA",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "LOMAS DE CARMELO",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "LOS PINOS",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "MANANTIALES",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "MARTIN CHICO",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "MARTIN CHICO DE CONCHILLAS",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "MEDIA AGUA",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "MIGUELETE DE CONCHILLAS",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "MINAS DE NARANCIO",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "MINUANO Y SAUCE",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "MOLLES DE MIGUELETE",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "NUEVA HELVECIA",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "NUEVA PALMIRA",
+    "cp": "70700"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "OMBUES DE LAVALLE",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PARAJE MINUANO",
+    "cp": "70500"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PASO ANTOLIN",
+    "cp": "70600"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PASO BIRRIEL",
+    "cp": "75200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PASO DE LA QUINTA",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PASO HOSPITAL",
+    "cp": "70600"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PASO HOSPITAL MANANTIALES",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PASO MORLAN",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PASO QUICHO",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PASTOREO",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PICADA DE BENITEZ",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PIEDRA CHATA",
+    "cp": "75200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PIEDRA DE LOS INDIOS",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PIEDRAS BLANCAS",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PLAYA AZUL",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PLAYA BRITOPOLIS",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PLAYA FOMENTO",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PLAYA PARANT",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "POLANCOS",
+    "cp": "70700"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PUERTO CONCORDIA",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PUERTO INGLES",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PUERTO PLATERO",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PUERTO ROSARIO",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PUNTA FRANCESA",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PUNTAS DE JUAN GONZALEZ",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PUNTAS DEL RIACHUELO",
+    "cp": "70600"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PUNTAS DEL ROSARIO",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PUNTAS DEL SAUCE",
+    "cp": "70600"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PUNTAS DE MELO",
+    "cp": "70600"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PUNTAS DE SAN JUAN",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "PUNTAS DE SAN PEDRO",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "QUINTON",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "RADIAL HERNANDEZ",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "RADIAL ROSARIO",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "REAL DE VERA",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "REDUCTO",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "RESGUARDO CUFRE",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "RIACHUELO",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "RINCON DEL REY",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "ROSARIO",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "ROSARIO Y COLLA",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "SAN JUAN",
+    "cp": "70600"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "SAN LUIS",
+    "cp": "70600"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "SAN LUIS DE TARARIRAS",
+    "cp": "70600"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "SAN LUIS SANCHEZ",
+    "cp": "70600"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "SAN PEDRO",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "SAN PEDRO DE ARRIBA",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "SAN PEDRO NORTE",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "SAN ROQUE",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "SANTA ANA",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "SANTA REGINA",
+    "cp": "70300"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "SANTA ROSA",
+    "cp": "70000"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "SARANDI CAMPANA",
+    "cp": "70800"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "TARARIRAS",
+    "cp": "70600"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "TERMINAL",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "TOMAS BELL",
+    "cp": "70500"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "TRES ESQUINAS",
+    "cp": "70200"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "VIBORAS",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "VIBORAS Y VACAS",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "VILLA PANCHA",
+    "cp": "70500"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "ZAGARZAZU",
+    "cp": "70100"
+  },
+  {
+    "departamento": "COLONIA",
+    "localidad": "ZUNIN",
+    "cp": "75200"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "ABELLA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "AGUAS BUENAS",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "ARROYO DE LOS PERROS",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "BARRANCAS COLORADAS",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "BARRIO DURAN",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "BATOVI",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "BAYGORRIA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "BLANQUILLO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "BLANQUILLO AL OESTE",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "CABALLERO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "CAPILLA DE FARRUCO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "CARLOS REYLES",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "CEIBAL",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "CERREZUELO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "CERRO CHATO",
+    "cp": "35200"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "CERRO CONVENTO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "CHACRAS DE DURAZNO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "CHILENO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "CHILENO CHICO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "CHILENO GRANDE (AGUERO)",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "COSTA DE CUADRA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "CUCHILLA DEL RINCON",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "CUCHILLA DE RAMIREZ",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "DE DIOS",
+    "cp": "98000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "DURAZNO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "ELIAS REGULES",
+    "cp": "98000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "ESTACION CHILENO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "FELICIANO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "FONSECA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "HIGUERAS DE CARPINTERIA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "LA ALEGRIA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "LA MAZAMORRA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "LA PALOMA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "LAS ACACIAS",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "LAS CAÑAS",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "LAS PALMAS",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "LAS TUNAS",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "LOS AGREGADOS",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "LOS TAPES",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "MAESTRE CAMPO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "MALBAJAR ESTE",
+    "cp": "98000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "MALBAJAR OESTE",
+    "cp": "98000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "MARIA CEJAS",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "MARISCALA",
+    "cp": "98000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "MARISCALA DEL CARMEN",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "MOLLES CHICO",
+    "cp": "45100"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "MOLLES DE QUINTEROS",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "MOURIÑO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "MUNICIPIO DE DURAZNO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "OMBUES DE ORIBE",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PALMAR DE PORRUA",
+    "cp": "65100"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PARADA SUR",
+    "cp": "45100"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PARISH",
+    "cp": "45100"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PASO DE AGUIRRE",
+    "cp": "98000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PASO DE CASTRO",
+    "cp": "98000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PASO DEL MEDIO LAS PALMAS",
+    "cp": "98000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PASO RAMIREZ",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PASO REAL DE CARPINTERIA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PASO TEJERA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PUEBLO CENTENARIO",
+    "cp": "45100"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PUEBLO DE ALVAREZ",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PUGLIA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PUNTAS DE CARPINTERIA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PUNTAS DE HERRERA",
+    "cp": "98000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "PUNTAS DE MALBAJAR",
+    "cp": "98000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "RINCON DE CUADRA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "RINCON DE LOS TAPES",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "ROLON",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "ROSSELL Y RIUS",
+    "cp": "98000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "SALINAS",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "SALINAS CHICO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "SANDE CHICO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "SANDU CHICO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "SAN JORGE",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "SAN JOSE DE LAS CAÑAS",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "SANTA BERNARDINA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "SARANDI DE LA CHINA",
+    "cp": "45100"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "SARANDI DEL YI",
+    "cp": "98000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "SARANDI DE RIO NEGRO",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "SAUCE DE HERRERA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "SAUCE DEL YI",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "TALA DE MARISCALA",
+    "cp": "98000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "TEJERA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "VERDUN",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "VILLA DEL CARMEN",
+    "cp": "97000"
+  },
+  {
+    "departamento": "DURAZNO",
+    "localidad": "VILLASBOAS",
+    "cp": "97000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "AHOGADOS",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "ANDRESITO",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "ARENAL CHICO",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "ARENAL GRANDE",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "ARROYO MALO",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "CAÑADA AMILIVIA",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "CERRO COLORADO",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "CHACRAS",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "CHACRAS DE BORGHI",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "COLONIA ALEMANA",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "COSTAS DEL TALA",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "COSTAS DE SAN JOSE",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "CUCHILLA DE VILLASBOAS",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "EL CORONILLA",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "EL TOTORAL",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "FERRIZO",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "ISMAEL CORTINAS",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "JUAN JOSE CASTRO",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "LA ALIANZA",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "LA CASILLA",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "LA CORDOBESA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "LA GUARDIA",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "LOS PUENTES",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "MARINCHO",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "PASO  DE LUGO",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "PASO HONDO",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "PUEBLO PINTOS",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "PUNTAS DE CHAMANGA",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "PUNTAS DEL CORRAL DE PIEDRA",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "PUNTAS DEL SAUCE",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "PUNTAS DE MARINCHO",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "PUNTAS DE SAN JOSE",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "PUNTAS DE SARANDI",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "RINCON DEL PALACIO",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "SAN GREGORIO DE FLORES",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "SANTA ADELAIDA",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "SARANDI",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "TALAS DE MACIEL",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "TRINIDAD",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "VILLA PASTORA",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORES",
+    "localidad": "VILLASBOAS",
+    "cp": "85000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "25 DE AGOSTO",
+    "cp": "95400"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "25 DE MAYO",
+    "cp": "95100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "ALEJANDRO GALLINAL",
+    "cp": "96500"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "ARRAYAN",
+    "cp": "34200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "ARROYO CHAMIZO",
+    "cp": "96200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "ARROYO DE LOS NEGROS",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "ARROYO LATORRE",
+    "cp": "96200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "ARROYO MONZON",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "ARROYO PELADO",
+    "cp": "95500"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "ARTEAGA",
+    "cp": "96500"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "BARRA MOLLES DEL TIMOTE",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "BARRA SAUCE DE MANSAVILLAGRA",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "BERRONDO",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CALLERI",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CANDIL",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CAPILLA DEL SAUCE",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CARDAL",
+    "cp": "95200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CASERIO LA FUNDACION",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CASUPA",
+    "cp": "96300"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CERRO CHATO",
+    "cp": "35200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CERRO DE LA MACANA",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CERROS DE FLORIDA",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CHACRAS DE FLORIDA",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CHACRAS DEL PINTADO",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CHAMIZO",
+    "cp": "96100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CHAMIZO CHICO",
+    "cp": "96100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CHILCAS",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CHINGOLAS",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COLONIA SANCHEZ",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COLONIA TREINTA Y TRES ORIENTALES",
+    "cp": "96100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CORRAL DE PIEDRA",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COSTA DE ARIAS",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COSTA DE ILLESCAS",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COSTA DE LA CRUZ",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COSTA DEL TALA",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COSTA DE PARANA",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COSTAS DE ARIAS",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COSTAS DE CHAMIZO",
+    "cp": "96100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COSTAS DE CHAMIZO GRANDE",
+    "cp": "96200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COSTAS DEL AMARILLO",
+    "cp": "96300"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COSTAS DEL PINTADO",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COSTAS DEL SANTA LUCIA GRANDE",
+    "cp": "96100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COSTAS DE MACIEL",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "COSTAS DE SANTA LUCIA CHICO",
+    "cp": "95200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "CUCHILLA SANTO DOMINGO",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "DR. A. GALLINAL",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "ESTACION CAPILLA DEL SAUCE",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "FERRER",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "FLORIDA",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "FRAY MARCOS",
+    "cp": "96200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "GOÑI",
+    "cp": "97000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "HERNANDARIAS",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "ILLESCAS",
+    "cp": "34200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "INDEPENDENCIA",
+    "cp": "95300"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "JOSE BATLLE Y ORDOÑEZ",
+    "cp": "34200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "JUNCAL",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "LA CIMBRA",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "LA CRUZ",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "LA ESCOBILLA",
+    "cp": "96200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "LA MACANA",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "LA PALMA",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "LAS PIEDRITAS",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "LA VICTORIA",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "MANSAVILLAGRA",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "MENDOZA CHICO",
+    "cp": "95600"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "MENDOZA GRANDE",
+    "cp": "95500"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "MOLLES DEL PESCADO",
+    "cp": "34200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "MOLLES DEL TIMOTE",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "MONTECORAL",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "NICO PEREZ",
+    "cp": "34200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PALERMO",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PANTANOSO DE CASTRO",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PASO CALLEROS",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PASO DE LOS NOVILLOS",
+    "cp": "95100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PASO REAL DE MANSAVILLAGRA",
+    "cp": "96500"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PASO VELA",
+    "cp": "95100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PIEDRA CAMPANA",
+    "cp": "96400"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PIEDRAS COLORADAS",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PINTADO",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "POLANCO DEL YI",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PUEBLO DE LOS MOROCHOS",
+    "cp": "35100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PUENTE DE MENDOZA",
+    "cp": "95500"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PUNTAS DE CALLEROS",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PUNTAS DE CHAMAME",
+    "cp": "96500"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PUNTAS DE CHAMIZO",
+    "cp": "96300"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PUNTAS DE ILLESCAS",
+    "cp": "34200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PUNTAS DE LA ESCOBILLA",
+    "cp": "96200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PUNTAS DEL ARROYO LATORRE",
+    "cp": "96200"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PUNTAS DE MACIEL",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PUNTAS DE MANSAVILLAGRA",
+    "cp": "96500"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PUNTAS DE SARANDI",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "PUNTAS DE SAUCE DE MACIEL",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "REBOLEDO",
+    "cp": "96400"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "RINCON DE LOS CAMILOS",
+    "cp": "97000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "RINCON DE VIGNOLI",
+    "cp": "95500"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "RINCON SAUCE DEL YI",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "SAN GABRIEL",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "SAN GERONIMO",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "SAN JUAN",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "SAN PEDRO DE TIMOTE",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "SANTA CLARA",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "SANTA TERESA",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "SARANDI GRANDE",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "SAUCE DEL YI",
+    "cp": "97000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "SAUCE DE MACIEL",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "SAUCE DE VILLANUEVA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "TABARE",
+    "cp": "98000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "TALA DE CASTRO",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "TALA DE MACIEL",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "TALITA",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "TORNERO",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "URIOSTE",
+    "cp": "94000"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "VALENTINES",
+    "cp": "35100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "VIGNOLI",
+    "cp": "96300"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "VILLA HIPICA",
+    "cp": "94100"
+  },
+  {
+    "departamento": "FLORIDA",
+    "localidad": "VILLA VIEJA",
+    "cp": "94000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "19 DE JUNIO",
+    "cp": "30300"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "ABRA DE ZABALETA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "AGUAS BLANCAS",
+    "cp": "30100"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "ALONSO",
+    "cp": "30300"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "ARAMENDIA",
+    "cp": "30300"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "AREQUITA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "ARROYO DEL MEDIO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "ARROYO DE LOS PATOS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "AZUCAR",
+    "cp": "30300"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "BARRA DE LOS CHANCHOS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "BARRANCAS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "BARRIGA NEGRA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "BARRIO LA CORONILLA - ANCAP",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "BLANES VIALE",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "CAMPANERO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "CANTERAS DEL VERDUN",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "CARNALES",
+    "cp": "30300"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "CASUPA",
+    "cp": "96300"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "CASUPA CHICO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "CERRO PELADO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "CHAMAME",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "COLON",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "CONSEJO DEL NIÑO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "COSTA DEL LENGUAZO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "COSTAS DE CORRALES",
+    "cp": "30300"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "COSTAS DEL SOLDADO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "EL ALTO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "EL PERDIDO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "EL SOLDADO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "EL TIGRE",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "ESPUELITAS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "ESTACION ANDREONI",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "ESTACION ORTIZ",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "ESTACION SOLIS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "GAETAN (CUCHILLA DE CARBAJAL)",
+    "cp": "96300"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "GODOY",
+    "cp": "34200"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "GUTIERREZ",
+    "cp": "30300"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "HIGUERITAS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "ILLESCAS",
+    "cp": "34200"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "JOSE BATLLE Y ORDOÑEZ",
+    "cp": "34200"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "JOSE PEDRO VARELA",
+    "cp": "30300"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "LA CUCHILLA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "LADRILLOS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "LA PLATA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "LARROSA",
+    "cp": "34200"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "LAS ACHIRAS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "LOS TAPES",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "MANGUERA AZUL",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "MARCO DE LOS REYES",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "MARISCALA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "MARMARAJA",
+    "cp": "20500"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "MINAS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "MOLLES DE AIGUA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "MOLLES DE CAÑADA GRANDE",
+    "cp": "30300"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "MOLLES DEL SAUCE",
+    "cp": "34100"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "OMBUES DE BENTANCOR",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "ORTIZ CASTRO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "PASO ARBELO",
+    "cp": "30100"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "PASO DE LOS TRONCOS",
+    "cp": "20500"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "PASO DE MESA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "PIRARAJA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "POLANCO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "POLANCO NORTE",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "POLANCO SUR",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "PORORO",
+    "cp": "20500"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "PUENTE DE MARMARAJA",
+    "cp": "20500"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "PUNTAS DE BARRIGA NEGRA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "PUNTAS DE LOS CHANCHOS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "PUNTAS DEL PERDIDO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "PUNTAS DE POLANCO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "PUNTAS DE SAN FRANCISCO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "PUNTAS DE SANTA LUCIA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "PUNTAS DE SOLIS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "PUNTAS DE VEJIGAS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "RETAMOSA",
+    "cp": "30300"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "RINCON DE CEBOLLATI",
+    "cp": "30300"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "RINCON DE MARISCALA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "RINCON DE SILVA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "ROLDAN",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "SAN FRANCISCO DE LAS SIERRAS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "SANTA LUCIA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "SARANDI DE GUTIERREZ",
+    "cp": "30300"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "SAUCE DE AIGUA",
+    "cp": "20500"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "SAUCE DE OLIMAR CHICO",
+    "cp": "34100"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "SIERRAS BLANCAS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "SOLDADO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "SOLIS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "SOLIS DE MATAOJO",
+    "cp": "30100"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "SOLIS GRANDE",
+    "cp": "91700"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "TAPES CHICO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "TAPES GRANDE",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "VALLE DE SOLIS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "VEJIGAS",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "VELAZQUEZ",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "VERDUN",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "VILLA DEL ROSARIO",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "VILLA SERRANA",
+    "cp": "30000"
+  },
+  {
+    "departamento": "LAVALLEJA",
+    "localidad": "ZAPICAN",
+    "cp": "34100"
+  },
+  {
+    "departamento": "LIMITE CONTESTADO",
+    "localidad": "LIMITE CONTESTADO",
+    "cp": "40200"
+  },
+  {
+    "departamento": "LIMITE CONTESTADO",
+    "localidad": "MASOLLER",
+    "cp": "40200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "ABRA DE CASTELLANOS",
+    "cp": "30100"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "ABRA DE PERDOMO",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "AIGUA",
+    "cp": "20500"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "ALFARO",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "ALFEREZ",
+    "cp": "20500"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "ARENAS DE JOSE IGNACIO",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "ARROYITO DE MEDINA",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "BALNEARIO BUENOS AIRES",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "BARRA DEL SAUCE",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "BARRA DE PORTEZUELO",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "BARRIO HIPODROMO",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "BARRIO KENNEDY",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "BELLA VISTA",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "BUENOS AIRES",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "CANTERAS DE MARELLI",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "CAÑADA BELLACA",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "CAÑADA DE LA CRUZ",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "CARAPE",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "CARLOS CAL",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "CERRO PELADO",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "CERROS AZULES",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "CHIHUAHUA",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "COLONIA J. SUAREZ",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "CORONILLA",
+    "cp": "20500"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "CORTE DE LA LEÑA",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "COSTAS DE JOSE IGNACIO",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "EDEN ROCK",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "EL CHORRO",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "EL EDEN",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "EL QUIJOTE",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "EL TESORO",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "FARO JOSE IGNACIO",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "FARO JOSE IGNACIO NORTE",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "GARZON",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "GERONA",
+    "cp": "20300"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "GREGORIO AZNAREZ",
+    "cp": "20300"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "GUARDIA VIEJA",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "JOSE IGNACIO",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LA BARRA",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LA CAPUERA",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LA FALDA",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LAGO DE LOS CISNES",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LAGUNA BLANCA",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LAGUNA DEL SAUCE",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LA JUANITA",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LAS CAÑAS",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LAS CUMBRES",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LAS FLORES",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LAS FLORES - ESTACION",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LA SIERRA",
+    "cp": "20300"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LA SONRISA",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LOS AROMOS",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LOS CEIBOS",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LOS CORCHOS",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "LOS TALAS",
+    "cp": "27300"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "MALDONADO",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "MANANTIALES",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "MATAOJO",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "MIRAMAR",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "MOLLES DE GARZON",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "NUEVA CARRARA",
+    "cp": "20300"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "OCEAN PARK",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PAGO DE LA PAJA",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PAN DE AZUCAR",
+    "cp": "20300"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PARQUE MEDINA",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PARTIDO NORTE",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PARTIDO OESTE",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PASO DE LA CANTERA",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PASO DE LOS TALAS",
+    "cp": "20500"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PINARES - LAS DELICIAS",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PIRIAPOLIS",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PLAYA GRANDE",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PLAYA HERMOSA",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PLAYA VERDE",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PORTEZUELO",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PUEBLO SOLIS",
+    "cp": "20300"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PUNTA BALLENA",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PUNTA COLORADA",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PUNTA DEL ESTE",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PUNTA FRIA",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PUNTA NEGRA",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PUNTAS DE JOSE IGNACIO",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PUNTAS DE LA SIERRA",
+    "cp": "20300"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PUNTAS DEL CAMPANERA",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PUNTAS DE MATAOJO",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "PUNTAS DE PAN DE AZUCAR",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "RINCON DE APARICIO",
+    "cp": "27300"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "RINCON DEL INDIO",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "RINCON DE LOS SOSA",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "RUTA 37 Y 9",
+    "cp": "20300"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "SALAMANCA",
+    "cp": "20500"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "SAN CARLOS",
+    "cp": "20400"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "SAN FRANCISCO",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "SAN JUAN DEL ESTE",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "SAN RAFAEL - EL PLACER",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "SANTA MONICA",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "SAN VICENTE",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "SARANDI DE AIGUA",
+    "cp": "20500"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "SARANDI DEL MATAOJO",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "SAUCE DE AIGUA",
+    "cp": "20500"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "SAUCE DE PORTEZUELO",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "SOLIS",
+    "cp": "20200"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "VALDIVIA",
+    "cp": "20500"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "VILLA DELIA",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MALDONADO",
+    "localidad": "ZANJA DEL TIGRE",
+    "cp": "20000"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "ABAYUBA",
+    "cp": "12400"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "AGUADA",
+    "cp": "11800"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "AIRES PUROS",
+    "cp": "11700"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "ATAHUALPA",
+    "cp": "11700"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "BAÑADOS DE CARRASCO",
+    "cp": "13000"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "BARRIO SUR",
+    "cp": "11100"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "BELVEDERE",
+    "cp": "11900"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "BRAZO ORIENTAL",
+    "cp": "11700"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "BUCEO",
+    "cp": "11300"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "CAPURRO, BELLA VISTA",
+    "cp": "11700"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "CARRASCO",
+    "cp": "11500"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "CARRASCO NORTE",
+    "cp": "11500"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "CASABO, PAJAS BLANCAS",
+    "cp": "12800"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "CASAVALLE",
+    "cp": "12300"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "CASTRO, P. CASTELLANOS",
+    "cp": "12000"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "CENTRO",
+    "cp": "11100"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "CERRITO",
+    "cp": "12300"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "CERRO",
+    "cp": "12800"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "CIUDAD VIEJA",
+    "cp": "11000"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "COLON CENTRO Y NOROESTE",
+    "cp": "12400"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "COLON SURESTE, ABAYUBA",
+    "cp": "12400"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "CONCILIACION",
+    "cp": "12600"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "CORDON",
+    "cp": "11200"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "FLOR DE MAROÑAS",
+    "cp": "12000"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "ITUZAINGO",
+    "cp": "12000"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "JACINTO VERA",
+    "cp": "11800"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "JARDINES DEL HIPODROMO",
+    "cp": "12000"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "LA BLANQUEADA",
+    "cp": "11600"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "LA COMERCIAL",
+    "cp": "11600"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "LA FIGURITA",
+    "cp": "11800"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "LA PALOMA, TOMKINSON",
+    "cp": "12600"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "LARRAÑAGA",
+    "cp": "11600"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "LAS ACACIAS",
+    "cp": "12300"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "LAS CANTERAS",
+    "cp": "11400"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "LA TEJA",
+    "cp": "11900"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "LEZICA, MELILLA",
+    "cp": "12500"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "MALVIN",
+    "cp": "11400"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "MALVIN NORTE",
+    "cp": "11400"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "MANGA",
+    "cp": "12300"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "MANGA, TOLEDO CHICO",
+    "cp": "12300"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "MAROÑAS, PARQUE GUARANI",
+    "cp": "12100"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "MELILLA",
+    "cp": "12500"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "MERCADO MODELO, BOLIVAR",
+    "cp": "11600"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "NUEVO PARIS",
+    "cp": "11900"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "PAJAS BLANCAS",
+    "cp": "12800"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "PALERMO",
+    "cp": "11200"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "PARQUE RODO",
+    "cp": "11200"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "PASO DE LA ARENA",
+    "cp": "12600"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "PASO DE LAS DURANAS",
+    "cp": "12900"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "PEÑAROL, LAVALLEJA",
+    "cp": "12400"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "PIEDRAS BLANCAS",
+    "cp": "12300"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "POCITOS",
+    "cp": "11300"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "PQUE. BATLLE, V. DOLORES",
+    "cp": "11600"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "PRADO, NUEVA SAVONA",
+    "cp": "11700"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "PTA. RIELES, BELLA ITALIA",
+    "cp": "13000"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "PUNTA CARRETAS",
+    "cp": "11200"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "PUNTA GORDA",
+    "cp": "11400"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "REDUCTO",
+    "cp": "11800"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "SANTA CATALINA",
+    "cp": "12800"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "SANTIAGO VAZQUEZ",
+    "cp": "12600"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "SAYAGO",
+    "cp": "12900"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "TOLEDO CHICO",
+    "cp": "12400"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "TRES CRUCES",
+    "cp": "11200"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "TRES OMBUES, VICTORIA",
+    "cp": "11900"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "UNION",
+    "cp": "11400"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "VILLA ESPAÑOLA",
+    "cp": "12000"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "VILLA GARCIA, MANGA RUR.",
+    "cp": "13000"
+  },
+  {
+    "departamento": "MONTEVIDEO",
+    "localidad": "VILLA MUÑOZ, RETIRO",
+    "cp": "11800"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "AL SUR DE ARROYO SACRA",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "ARAUJO",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "ARBOLITO (TOTORAL)",
+    "cp": "60100"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "ARROYO MALO",
+    "cp": "60200"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "ARROYO NEGRO",
+    "cp": "60300"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "BEISSO",
+    "cp": "60100"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "BELLA VISTA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "CANGUE",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "CAÑADA DEL PUEBLO",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "CARUMBE",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "CASA BLANCA",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "CERRO CHATO",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "CHACRAS DE PAYSANDU",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "CHACRAS DE PAYSANDU NORTE",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "CHACRAS DE PAYSANDU SUR",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "CHAPICUY",
+    "cp": "50000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "COLONIA ARROYO MALO",
+    "cp": "60200"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "COLONIA CANGUE",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "COLONIA JUNCAL",
+    "cp": "60100"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "COLONIA LAS DELICIAS",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "COLONIA PAYSANDU",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "COLONIA SANTA BLANCA",
+    "cp": "60200"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "COLONIA URUGUAYA",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "CONSTANCIA",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "COSTA DE SACRA",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "CUCHILLA DE BURICAYUPI",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "CUCHILLA DE FUEGO",
+    "cp": "60100"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "CUCHILLA SAN JOSE",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "EL CHACO",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "EL DURAZNAL",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "EL EUCALIPTUS",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "EL HORNO",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "EL TARUGO",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "ESTACION PORVENIR",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "ETCHEMENDI",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "GALLINAL",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "GUAVIYU DE QUEBRACHO",
+    "cp": "60200"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "GUAYABOS",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "GUICHON",
+    "cp": "60100"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "LA LATA RUTA 3 (KM. 375)",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "LA PAZ (RUTA 3 KM. 346)",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "LAS FLORES",
+    "cp": "60300"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "LAS PALMAS",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "LA TENTACION",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "LORENZO GEYRES",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "MERINOS",
+    "cp": "60100"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "MOLLES GRANDE",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "MORATO (TRES ARBOLES)",
+    "cp": "60100"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "NUEVO PAYSANDU",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "ORGOROSO",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PALMAR DEL QUEBRACHO",
+    "cp": "60200"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PARADA DAYMAN",
+    "cp": "50000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PARADA PANDULE",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PARADA RIVAS",
+    "cp": "60200"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PASO DE LOS CARROS",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PAYSANDU",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PERICO MORENO",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PIEDRAS COLORADAS",
+    "cp": "60300"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PIEDRA SOLA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PIÑERA",
+    "cp": "60100"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PORVENIR",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PUEBLO ALONZO",
+    "cp": "60100"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PUEBLO ESPERANZA",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PUEBLO FEDERACION",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PUNTAS DE ARROYO NEGRO",
+    "cp": "60300"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PUNTAS DE BACACUA",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PUNTAS DE BURICAYUPI",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PUNTAS DE CANGUE",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PUNTAS DE GUALEGUAY",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "PUNTAS DE LAS ISLETAS",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "QUEBRACHO",
+    "cp": "60200"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "QUEGUAYAR",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "QUEGUAY GRANDE",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "RABON",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "SAN FELIX",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "SAN FRANCISCO",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "SAN MAURICIO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "SAN MIGUEL",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "SANTA KILDA",
+    "cp": "60200"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "SAUCE DE ABAJO",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "SAUCE DEL BURICAYUPI",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "SAUCE DEL QUEGUAY",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "SOTO",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "TAMBORES",
+    "cp": "45000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "TERMAS DE ALMIRON",
+    "cp": "60100"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "TERMAS DE GUAVIYU",
+    "cp": "60200"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "TOMAS PAZ",
+    "cp": "50000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "TRES BOCAS",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "VALDEZ",
+    "cp": "60000"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "VILLA MARIA (TIATUCURA)",
+    "cp": "60100"
+  },
+  {
+    "departamento": "PAYSANDU",
+    "localidad": "ZEBALLOS",
+    "cp": "60000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "ALGORTA",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "ARROYO NEGRO",
+    "cp": "60000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "BARRIO ANGLO",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "BELLACO",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "CAÑITAS",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "CARACOLES",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "COLONIA EL OMBU",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "COLONIA JOHN F. KENNEDY",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "DON ESTEBAN",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "EL ABROJAL",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "EL PROGRESO",
+    "cp": "45100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "EL SURCO",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "ESTACION FRANCIA",
+    "cp": "45100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "ESTANCIA VICHADERO",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "FRAY BENTOS",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "ISLA DE ARGUELLES",
+    "cp": "45100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "LA ARENA",
+    "cp": "97000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "LA CORONILLA",
+    "cp": "45100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "LA FLORIDA",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "LA PALMA",
+    "cp": "45100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "LAS CAÑAS",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "LAS FLORES",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "LAS FRACCIONES",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "LAS MARGARITAS",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "LA UNION",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "LOS ARRAYANES",
+    "cp": "75000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "LOS MELLIZOS",
+    "cp": "60100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "LOS RANCHOS",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "MATAOJO",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "MENAFRA",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "MERINOS",
+    "cp": "60100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "MOLLES DE PORRUA",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "NUEVO BERLIN",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "OMBUCITOS",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "PALMAR GRANDE",
+    "cp": "60100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "PASO DE BALBUENA",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "PASO DE LEOPOLDO",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "PASO DE LOS COBRES",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "PASO DE SOCA",
+    "cp": "45100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "PASO RAMIREZ",
+    "cp": "97000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "PAURU",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "PORTON HAEDO",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "PTE. SAN MARTIN",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "PUEBLO GRECCO",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "PUNTAS DE AVERIAS",
+    "cp": "60100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "ROLON",
+    "cp": "45100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "SANCHEZ",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "SANCHEZ CHICO",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "SAN JAVIER",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "SAN LORENZO",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "SANTA ELISA",
+    "cp": "60000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "SANTA ISABEL",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "SANTA ROSA",
+    "cp": "45100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "SARANDI",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "SARANDI DE NAVARRO",
+    "cp": "45100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "SAUCE",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "TRES BOCAS",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "TRES QUINTAS",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "ULESTE",
+    "cp": "60000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "VALLE DE SOBA",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "VILLA GENERAL BORGES",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "VILLA MARIA",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "YAGUARETE",
+    "cp": "65000"
+  },
+  {
+    "departamento": "RIO NEGRO",
+    "localidad": "YOUNG",
+    "cp": "65100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "ABROJAL",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "ALBORADA",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "AMARILLO",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "ARROYO BLANCO",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "ARROYO SAUZAL",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "ATAQUES",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "BAÑADO DEL CHAJA",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "BARRA DE ATAQUES",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "BARRIO RECREO",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "BATOVI",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "BERRUTI",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "BLANQUILLOS",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "BUENA ORDEN AL NORTE",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "BUENA UNION",
+    "cp": "40100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CAPON ALTO",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CARAGUATA",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CARPINTERIA",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CERRILLADA",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CERRO ALEGRE",
+    "cp": "40100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CERRO BLANCO DE CUÑAPIRU",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CERRO CAQUEIRO",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CERRO CHAPEU",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CERRO CHATO",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CERRO PELADO",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CERRO PELADO AL ESTE",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CERROS BLANCOS",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CERROS DE LA CALERA",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CERRO SOLITO",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CHIRCA DE CARAGUATA",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CORONILLA",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CORONILLA DE CORRALES",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "COSTAS DE CUÑAPIRU",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CRUZ DE SAN PEDRO",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CUCHILLA DE TRES CERROS",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CUCHILLA DE YAGUARI",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CUCHILLA MANGUERAS",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CUÑAPIRU",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CURTICEIRAS",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "CURTUME",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "EL CEIBO",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "EL PALMITO",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "GUAVIYU",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "HOSPITAL",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "LA CAILLAVA",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "LA CALERA",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "LA CERRILLADA",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "LA CHILCA",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "LAGOS DEL NORTE",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "LAGUNON",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "LA PALMA",
+    "cp": "40100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "LA PEDRERA",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "LAS FLORES",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "LAURELES",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "LOS POTREROS",
+    "cp": "40100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "LUNAREJO",
+    "cp": "40100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "MANDUBI",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "MANUEL DIAZ",
+    "cp": "45000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "MASOLLER",
+    "cp": "40200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "MINAS DE CORRALES",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "MINAS DE CUÑAPIRU (USINAS)",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "MINAS DE ZAPUCAY",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "MOIRONES",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PARADA MEDINA",
+    "cp": "40100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PASO AMARILLO",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PASO ATAQUES",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PASO CASILDO",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PASO DE ARRIERA",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PASO DE ATAQUES",
+    "cp": "40100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PASO DE FRONTERA",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PASO DE GAIRE",
+    "cp": "45000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PASO DE LA ARENA",
+    "cp": "40100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PASO DE LA CALERA",
+    "cp": "40100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PASO DEL LAGUNON",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PASO DEL PUERTO",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PASO DEL TAPADO",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PASO LAPUENTE",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PASO SERPA",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PIEDRAS BLANCAS",
+    "cp": "40100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PLATON",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PUEBLO DE LOS SANTOS",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PUEBLO SOCORRO",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PUNTAS DE ABROJAL",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PUNTAS DE CORRALES",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PUNTAS DE CUÑAPIRU",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PUNTAS DEL SAUZAL",
+    "cp": "40100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "PUNTAS DEL YAGUARI",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "RINCON DE AMARILLO",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "RINCON DE DINIZ",
+    "cp": "45000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "RINCON DE LOS CASTILLOS",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "RINCON DE MORAES",
+    "cp": "40100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "RINCON DE RODRIGUEZ",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "RINCON DE ROLAND",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "RINCON DE TRES CERROS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "RINCON DE YAGUARI",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "RIVERA",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "SAN GREGORIO",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "SANTA ERNESTINA",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "SANTA ISABEL",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "SANTA TERESA",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "SAUCE DE BATOVI",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "SAUZAL",
+    "cp": "40100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "SEGARRA",
+    "cp": "41100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "TRANQUERAS",
+    "cp": "40100"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "TRES CERROS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "TRES CRUCES",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "TRES PUENTES",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "VICHADERO",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "VILLA INDART",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "YAGUARI",
+    "cp": "40000"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "ZANJA HONDA",
+    "cp": "41200"
+  },
+  {
+    "departamento": "RIVERA",
+    "localidad": "ZANJA HONDA DE TRANQUERAS",
+    "cp": "40100"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "18 DE JULIO",
+    "cp": "27100"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "19 DE ABRIL",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "ABRA DE ALFEREZ",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "AGUAS DULCES",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "ALFEREZ",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "ANTONIOPOLIS",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "ARACHANIA",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "ARBOLITO",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "BALNEARIO PUEBLO NUEVO",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "BARRA DEL CHUY",
+    "cp": "27100"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "BARRA DE VALIZAS",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "BARRA ISLA NEGRA",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "BARRANCAS DE LA CORONILLA",
+    "cp": "27100"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "BARRANCAS DE LA PEDRERA",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "BARRIO CARDOZO",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "BARRIO PEREIRA",
+    "cp": "27100"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "BARRIO PORVENIR",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "BARRIO TORRES",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "CABO POLONIO",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "CAPACHO",
+    "cp": "27100"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "CASTILLOS",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "CEBOLLATI",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "CERRO DE LOS ROCHA",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "CERRO DE PESCADORES",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "CHUY",
+    "cp": "27100"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "COLONIA GREISSING",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "CORONILLA DEL MAR",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "COSTA AZUL",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "COSTAS DE CEBOLLATI",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "CUCHILLA DE GARZON",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "CUCHILLA DEL ARBOLITO",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "DIAMANTE DE LA PEDRERA",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "EL CANELON",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "EL CHIMANGO",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "EMPALME DE VELAZQUEZ",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "FORTIN DE SAN MIGUEL",
+    "cp": "27100"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "GARZON ABAJO",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "GARZON AL MEDIO",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "GARZON ARRIBA",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "INDIA MUERTA",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "ISLA NEGRA",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "KILOMETRO 18",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LA AGUADA",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LA AGUADA Y COSTA AZUL",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LA CENTINELA",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LA CORONILLA",
+    "cp": "27100"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LA CORONILLA FISHING CLUB",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LA ESMERALDA",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LA FORTALEZA DE SANTA TERESA",
+    "cp": "27100"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LA PEDRERA",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LA RIBIERA",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LASCANO",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LA SIERRA",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LA TUNA",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LOMAS",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LOS AJOS",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LOS CERRILLOS",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "LOS INDIOS",
+    "cp": "27100"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "MAR DEL PLATA",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "OCEANIA DEL POLONIO",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "ORATORIO",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PALMAR",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PALMAR DE CASTILLOS",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PALMARES DE LA CORONILLA",
+    "cp": "27100"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PARALLE",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PASO DEL BAÑADO",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PASO DEL OMBU",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PASO DE LOPEZ",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PASO DOÑA ROSA",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PEDRERA NORTE",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PICADA TOLOSA",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PLANO 291",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PUEBLO NUEVO",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PUENTE VALIZAS",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PUERTO DE LOS BOTES",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PUERTO LA PALOMA",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PUIMAYEN",
+    "cp": "27100"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PUNTA CEBOLLATI",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PUNTA DEL DIABLO",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PUNTA PALMAR",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PUNTA RUBIA",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "PUNTAS DE DON CARLOS",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "QUEBRACHO",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "RINCON DE LOS OLIVERA",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "RINCON DE VALIZAS",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "ROCHA",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "SAMUEL",
+    "cp": "27100"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "SAN ANTONIO",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "SAN LUIS AL MEDIO",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "SAN SEBASTIAN",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "SAN SEBASTIAN DE LA PEDRERA",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "SANTA ISABEL DE LA PEDRERA",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "SANTA TERESA DE LA CORONILLA 1",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "SANTA TERESA DE LA CORONILLA 2",
+    "cp": "27200"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "SARANDI DE LA INDIA MUERTA",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "SAUCE DE ROCHA",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "SIERRA DE LOS ROCHA",
+    "cp": "27000"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "TAJAMARES DE LA PEDRERA",
+    "cp": "27400"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "VELAZQUEZ",
+    "cp": "27300"
+  },
+  {
+    "departamento": "ROCHA",
+    "localidad": "VUELTA DEL PALMAR",
+    "cp": "27200"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "ARENITAS BLANCAS",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "BALNEARIO ALBISU",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "BELEN",
+    "cp": "50200"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "BIASSINI",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "BORDENAVE",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "CAMPO DE TODOS",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "CARUMBE",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "CELESTE",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "CERRILLADA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "CERRILLADAS DE SAUCEDO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "CERRO CHATO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "CERROS DE VERA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "CHACRAS DE BELEN",
+    "cp": "50200"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "CHACRAS DE CONSTITUCION",
+    "cp": "50100"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "COLONIA 18 DE JULIO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "COLONIA ITAPEBI",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "COLONIA LAVALLEJA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "COLONIA OSIMANI",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "COLONIA RUBIO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "CONSTITUCION",
+    "cp": "50100"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "CORRAL DE PIEDRA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "CORRALITO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "CUCHILLA DE GUAVIYU",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "CUCHILLA DEL SALTO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "EL ESPINILLAR",
+    "cp": "50100"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "EL MELLADO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "FERREIRA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "GARIBALDI",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "GUAVIYU DE ARAPEY",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "ITAPEBI",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "LA BOLSA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "LA BOLSA 02",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "LA BOLSA 03",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "LA CABALLADA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "LAS FLORES",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "LAURELES",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "LA VITICOLA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "LLUVERAS",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "LOS ORIENTALES",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "MATAOJITO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "MATAOJO GRANDE",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "NUEVA HESPERIDES",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "OLIVERA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "OSIMANI Y LLERENA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PALOMAS",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PARADA HERRERIA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PARQUE JOSE LUIS",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PASO CEMENTERIO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PASO DE LAS PIEDRAS DE ARERUNGUA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PASO DEL PARQUE DEL DAYMAN",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PASO DEL POTRERO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PASO DEL TAPADO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PASO FIALHO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PASO NUEVO DEL ARAPEY",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PASO  VALEGA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PEPE NUÑEZ",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PUEBLO CAYETANO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PUEBLO FARIAS",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PUEBLO FERNANDEZ",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PUEBLO QUINTANA",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PUEBLO RAMOS",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "PUNTAS DE VALENTIN",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "RINCON DE VALENTIN",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "RUSSO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "SALTO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "SAN ANTONIO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "SARANDI DE ARAPEY",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "SAUCE CHICO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "SAUCEDO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "SOPAS",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "TALAS DE ITAPEBI",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "TERMAS DEL ARAPEY",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "TERMAS DEL DAYMAN",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "TORO NEGRO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "TROPEZON",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "TROPIEZO",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "VALENTIN GRANDE",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "YACUY",
+    "cp": "50200"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "ZANJA DE ALCAIN",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SALTO",
+    "localidad": "ZANJA DEL TIGRE",
+    "cp": "50000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "18 DE JULIO",
+    "cp": "90200"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "ARROYO DE LA VIRGEN",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "ARROYO LLANO",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "AUTODROMO",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "AUTODROMO NACIONAL",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "BAÑADO",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "BELLA VISTA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "BOCA DEL CUFRE",
+    "cp": "80300"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "CAGANCHA",
+    "cp": "80400"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "CAGANCHA CHICO",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "CAÑADA GRANDE",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "CAPURRO",
+    "cp": "90200"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "CARRETA QUEMADA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "CERAMICAS DEL SUR",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "CHAMIZO",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "CIUDAD DEL PLATA",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "COLOLO TINOSA",
+    "cp": "80100"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "COLONIA AMERICA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "COLONIA DELTA",
+    "cp": "80300"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "COLONIA DR. BERNARDO ETCHEPARE",
+    "cp": "90200"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "COLONIA FERNANDEZ CRESPO",
+    "cp": "80200"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "COLONIA ITALIA",
+    "cp": "80100"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "COLONIA JUAN MARIA PEREZ",
+    "cp": "80100"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "COLONIA SAN JOAQUIN",
+    "cp": "80200"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "COLONIA WILSON",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "CORONILLA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "COSTA DEL MAURICIO",
+    "cp": "80100"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "COSTAS DEL SAUCE",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "COSTAS DE PEREIRA",
+    "cp": "80200"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "CRUZ DE LOS CAMINOS",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "CUCHILLA DEL VICHADERO",
+    "cp": "80400"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "CUCHILLA DE PEREIRA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "CUCHILLA SECA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "DELTA EL TIGRE",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "ECILDA PAULLIER",
+    "cp": "80300"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "ESCUDERO",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "ESTACION RODRIGUEZ",
+    "cp": "80400"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "FAJARDO",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "FAJINA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "GONZALEZ",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "GUAYCURU",
+    "cp": "85000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "ITUZAINGO",
+    "cp": "90200"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "JESUS MARIA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "JUAN SOLER",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "JUNCAL",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "KIYU - ORDEIG",
+    "cp": "80100"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "LA BOYADA",
+    "cp": "80300"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "LA CASILLA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "LA CUCHILLA",
+    "cp": "80400"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "LAUREL",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "LIBERTAD",
+    "cp": "80100"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "MAHOMA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "MAL ABRIGO",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "MANGRULLO",
+    "cp": "80200"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "MONTE GRANDE",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "MUNDO AZUL",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "MUNDO AZUL AGUIRRE",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "ORILLAS DEL PLATA",
+    "cp": "80100"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PACHINA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PANTA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PANTANOSO",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PARQUE POSTEL",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PARQUE POSTEL CNEL. ADRIAN MEDINA",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PASO BELASTIQUI",
+    "cp": "90200"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PASO DE CAMES",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PASO DE LAS PIEDRAS",
+    "cp": "80200"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PASO DEL CARRETON",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PASO DEL GUAYCURU",
+    "cp": "85000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PASO DEL REY",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PASO DE MAS",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PAVON",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PENINO",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PERICO PEREZ",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PICADA GAMBETTA",
+    "cp": "80300"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PLAYA PASCUAL",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PUEBLO NUEVO",
+    "cp": "90200"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PUNTAS DE CAGANCHA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PUNTAS DE CAÑADA GRANDE",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PUNTAS DE CHAMIZO",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PUNTAS DE GREGORIO",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PUNTAS DE LAUREL",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PUNTAS DE TROPA VIEJA",
+    "cp": "80100"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "PUNTAS DE VALDEZ",
+    "cp": "80100"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "RADIAL RUTA 3",
+    "cp": "80100"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "RAFAEL PERAZZA",
+    "cp": "80200"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "RAIGON",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "RINCON DE ALBANO",
+    "cp": "90200"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "RINCON DE ARAZATI",
+    "cp": "80300"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "RINCON DE ARIAS",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "RINCON DE BUSCHENTAL",
+    "cp": "80100"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "RINCON DE CUFRE",
+    "cp": "80300"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "RINCON DE LA BOLSA",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "RINCON DE LA TORRE",
+    "cp": "80400"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "RINCON DEL PINO",
+    "cp": "80200"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "RINCON DE NAZARETH",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "ROCHO",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "SAFICI",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "SAN FERNANDO",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "SAN FERNANDO CHICO",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "SAN GREGORIO",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "SAN JOSE DE MAYO",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "SANTA MONICA",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "SAUCE",
+    "cp": "80100"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "SAUCE CHICO",
+    "cp": "80100"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "SCAVINO",
+    "cp": "80300"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "TABAREZ",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "TALA DE PEREIRA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "TRANQUERA COLORADA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "TROPAS VIEJAS",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "TROPEZON",
+    "cp": "80400"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "VALDEZ CHICO",
+    "cp": "80100"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "VILLA MARIA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "VILLA OLIMPICA",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "VILLA RIVES",
+    "cp": "80500"
+  },
+  {
+    "departamento": "SAN JOSE",
+    "localidad": "ZANJA HONDA",
+    "cp": "80000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "AGRACIADA",
+    "cp": "70700"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "ALTOS DEL PERDIDO",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "ARENAL CHICO",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "ARROYO DEL MEDIO",
+    "cp": "75300"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "ARROYO GRANDE",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "ASENCIO",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "AZOTEA DE VERA",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "BAJOS DEL PERDIDO",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "BEQUELO",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "BIZCOCHO",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "BUENA VISTA",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "CAÑADA MAGALLANES",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "CAÑADA NIETO",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "CAÑADA PARAGUAYA",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "CARDONA",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "CASTILLOS",
+    "cp": "70100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "CERRO ALEGRE",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "CERRO VERA",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "CHACRAS DE DOLORES",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "CHACRAS DE MERCEDES",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "COLOLO",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "COLONIA CONCORDIA",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "COLONIA DIAZ",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "COLONIA LARRAÑAGA",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "COLONIA SANTA CLARA",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "COLONIA URUGUAYA",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "COQUIMBO",
+    "cp": "75500"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "CORRALITO",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "COSTA DEL AGUILA",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "COSTAS DEL PERDIDO",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "CUATRO BOCAS DE BUENA VISTA",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "CUCHILLA DEL CORRALITO",
+    "cp": "75400"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "CUCHILLA DEL PERDIDO",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "CUEVA DEL TIGRE",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "DOLORES",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "DURAZNITO",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "EGAÑA",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "EL AGUILA",
+    "cp": "75500"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "EL TALA",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "ESPINILLO",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "GARULA",
+    "cp": "75500"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "GRITO DE ASENCIO",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "JOSE ENRIQUE RODO",
+    "cp": "75400"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "LA CONCORDIA",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "LA LAGUNA",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "LA LOMA",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "LA PALMA",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "LARES",
+    "cp": "70100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "LAS MAULAS",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "LA TABLA",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "LATA DEL PERDIDO",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "MACIEL",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "MERCEDES",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "MONZON",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "OLIVERA",
+    "cp": "75500"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "PALMAR",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "PALMITAS",
+    "cp": "75500"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "PALO SOLO",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "PARADA SUAREZ",
+    "cp": "75400"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "PASO DE LA ARENA",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "PASO DE RAMOS",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "PEDRO CHICO",
+    "cp": "75500"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "PERSEVERANO",
+    "cp": "70100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "PROGRESO",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "PUNTAS DE ARENALES",
+    "cp": "70700"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "PUNTAS DE DURAZNO",
+    "cp": "75400"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "PUNTAS DEL TALA",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "PUNTAS DE SAN SALVADOR",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "RINCON DE CAÑADA NIETO",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "RINCON DE COLOLO",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "RINCON DE RUIZ",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "RISSO",
+    "cp": "75200"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "SAN DIOS",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "SAN MARTIN",
+    "cp": "75400"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "SANTA BLANCA",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "SANTA CATALINA",
+    "cp": "75300"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "SARANDI CHICO",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "UNIDAD COOPERARIA No 1",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "VILLA ALEJANDRINA",
+    "cp": "70700"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "VILLA DARWIN",
+    "cp": "75000"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "VILLA SORIANO",
+    "cp": "75100"
+  },
+  {
+    "departamento": "SORIANO",
+    "localidad": "ZANJA HONDA",
+    "cp": "75300"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "ACHAR",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "ARROYO DEL MEDIO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "ATAQUE",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "BALNEARIO IPORA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "BAÑADO DE CAÑAS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "BAÑADO DE ROCHA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "BARRIO LA MATUTINA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "BARRIO LIBERTAD",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "BARRIO LOPEZ",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "BARRIO SANTANGELO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "BARRIO TORRES",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "BLANQUILLOS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CAÑADA DEL ESTADO",
+    "cp": "45200"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CAÑAS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CARAGUATA AL NORTE",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CARDOSO",
+    "cp": "45100"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CARDOZO CHICO",
+    "cp": "45100"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CARPINTERIA",
+    "cp": "45200"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CERRO BATOVI",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CERRO CHATO",
+    "cp": "45200"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CERRO DEL ARBOLITO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CERRO DE PASTOREO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CERRO DE PEREIRA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CERROS DE CLARA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CHAMBERLAIN",
+    "cp": "45100"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CHARATA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CHURCHILL",
+    "cp": "45100"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CINCO SAUCES",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CLARA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CLAVIJO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "COLMAN",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "COSTAS DE CARAGUATA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "COSTAS DE TRES CRUCES",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "COYO MARTINEZ",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CRUZ DE LOS CAMINOS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CUCHILLA DE LA CASA DE PIEDRA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CUCHILLA DE LA PALMA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CUCHILLA DE LAURELES",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CUCHILLA DEL OMBU",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CUCHILLA DE PERALTA",
+    "cp": "45100"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "CURTINA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "EL EMPALME",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "ESTACION MENENDEZ",
+    "cp": "45100"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "FRIGORIFICO MODELO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "HERIBERTO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LA ALDEA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LA BOLSA 01",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LA BOLSA 02",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LA HILERA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LAMBARE",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LA PALMA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LA PEDRERA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LARRAYOS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LAS ARENAS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LAS CHIRCAS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LAS PAJAS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LAS TOSCAS DE CARAGUATA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LAURA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LAURELES",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS CERROS",
+    "cp": "45200"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS COITINHOS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS CUADRADOS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS FEOS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS FURTADOS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS GARCIA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS GOMEZ",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS LAURELES",
+    "cp": "45200"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS MALAVARES",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS ORTICES",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS RODRIGUEZ",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS ROSANOS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS ROSAS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS SEMPER",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "LOS VAZQUEZ",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "MARTINOTE",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "MINUANO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "MONTEVIDEO CHICO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "ONCE CERROS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PAMPA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PASO BONILLA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PASO DE CEFERINO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PASO DE LAS CARRETAS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PASO DE LAS FLORES",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PASO DE LAS TOSCAS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PASO DEL CERRO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PASO DEL MEDIO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PASO DE LOS NOVILLOS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PASO DE LOS TOROS",
+    "cp": "45100"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PASO DE PEREZ",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PASO HONDO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PASO LIVINDO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PASO VICTOR",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PICADA DE CUELLO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PIEDRA SOLA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PUEBLO CLAVIJO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PUEBLO DE ARRIBA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PUEBLO DEL BARRO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PUNTA DE CARRETERA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PUNTAS DE CINCO SAUCES",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "PUNTAS DE LAURELES",
+    "cp": "45200"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "RINCON DE FREITAS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "RINCON DE GILOCA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "RINCON DE LA ALDEA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "RINCON DE LA BOLSA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "RINCON DE LA LAGUNA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "RINCON DEL BONETE",
+    "cp": "45100"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "RINCON DE LOS MACHADO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "RINCON DE PEREIRA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "RINCON DE ZAMORA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "RIVERA CHICO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "SAN BENITO",
+    "cp": "45200"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "SAN GREGORIO DE POLANCO",
+    "cp": "45200"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "SAN JOAQUIN",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "SAUCE DE BATOVI",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "SAUCE DE TRANQUERAS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "SAUCE SOLO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "SAUCE SOLO DEL RIO NEGRO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "TACUAREMBO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "TACUAREMBO CHICO",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "TAMBORES",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "TIERRAS COLORADAS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "TRES GUITARRAS",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "TURUPI",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "VALLE EDEN",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "VILLA ANSINA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "ZAMBULLON",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "ZAPARA",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TACUAREMBO",
+    "localidad": "ZAPUCAY",
+    "cp": "45000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ACOSTA",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARRAYANES DE CEBOLLATI",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARRAYANES DE CORRAL DE CEBOLLATI",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARROCERA BONOMO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARROCERA EL TIGRE",
+    "cp": "31100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARROCERA LA CATUMBERA",
+    "cp": "37100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARROCERA LA QUERENCIA",
+    "cp": "37100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARROCERA LAS PALMAS",
+    "cp": "31100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARROCERA LOS CEIBOS",
+    "cp": "31100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARROCERA LOS TEROS",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARROCERA MINI",
+    "cp": "31100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARROCERA PROCIPA",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARROCERA RINCON",
+    "cp": "37100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARROCERA SAN FERNANDO",
+    "cp": "37100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARROCERA SANTA FE",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARROCERA ZAPATA",
+    "cp": "31100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "ARROZAL TREINTA Y TRES",
+    "cp": "31100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "AVESTRUZ CHICO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "BAÑADO DE ORO",
+    "cp": "31100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "BARRIO ABREU",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "CAÑADA CHICA",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "CAÑADA DE LAS PIEDRAS",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "CAÑADA DEL SAUCE",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "CERRO CHATO",
+    "cp": "35200"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "CERRO PELADO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "CERROS DE AMARO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "CIPA CEBOLLATI",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "CIPA OLIMAR",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "CIPA SECADOR",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "CORRALES DE CEBOLLATI",
+    "cp": "30300"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "COSTAS DEL ARROYO MALO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "COSTAS DEL SARANDI",
+    "cp": "31100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "COSTAS DE TACUARI",
+    "cp": "37100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "CUCHILLA DE DIONISIO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "CUCHILLA DE OLMOS",
+    "cp": "31100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "EJIDO DE TREINTA Y TRES",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "EL BELLACO",
+    "cp": "30300"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "EL CARMEN",
+    "cp": "35200"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "EL CATETE",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "GRAL. ENRIQUE MARTINEZ",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "HIGUERONES",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "JULIO MARIA SANZ",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "LA CALAVERA",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "LA CALERA",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "LA LATA",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "LAS CHACRAS",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "LAS PAVAS",
+    "cp": "35100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "LECHIGUANA DE CORRALES",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "LOS CEIBOS",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "MARIA ALBINA",
+    "cp": "30300"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "MARIA ISABEL",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "MATE DULCE",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "MENDIZABAL",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "MOLLES DE OLIMAR",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "NOQUES DE OLIMAR CHICO",
+    "cp": "35100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "OLIMAR GRANDE",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "PALO A PIQUE",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "PANTEON",
+    "cp": "30300"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "PASO ANCHO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "PASO DE AVERIAS",
+    "cp": "35100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "PASO DE LA ATAHONA",
+    "cp": "35100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "PASO DE LA LAGUNA",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "PASO DEL SAUCE",
+    "cp": "30300"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "PASO DE PIRIZ",
+    "cp": "31100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "POBLADO ALONZO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "PUNTAS DE LEONCHO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "PUNTAS DEL ORO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "PUNTAS DE LOS CEIBOS",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "PUNTAS DEL PARAO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "PUNTAS DE QUEBRACHO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "RINCON",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "RINCON DE GADEA",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "RINCON DE IGUINI",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "RINCON DE LOS FRANCOS",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "RINCON DE QUINTANA",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "RINCON DE URTUBEY",
+    "cp": "35100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "SANTA CLARA DE OLIMAR",
+    "cp": "35300"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "SAUCE DE CORRALES",
+    "cp": "30300"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "SIERRA DEL YERBAL",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "SIETE CASAS",
+    "cp": "31100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "TREINTA Y TRES",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "TUPAMBAE",
+    "cp": "36100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "VALENTINES",
+    "cp": "35100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "VERDE ALTO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "VERGARA",
+    "cp": "31100"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "VILLA PASSANO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "VILLA SARA",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "YERBAL CHICO",
+    "cp": "33000"
+  },
+  {
+    "departamento": "TREINTA Y TRES",
+    "localidad": "YERBALITO",
+    "cp": "33000"
+  }
+]
